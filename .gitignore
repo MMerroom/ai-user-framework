@@ -1,0 +1,16 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Secrets & private drafts (never commit to public repo)
+.env
+.env.*
+*.key
+*.pem
+*secret*
+private/
+drafts/
