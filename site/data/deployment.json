@@ -1,0 +1,183 @@
+{
+  "verifiedDate": "2026-12-04",
+  "platforms": [
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "role": "靜態網站免費託管與版本發布",
+      "needsBackend": "不支援（純靜態 HTML/CSS/JS）",
+      "needsDatabase": "無內建資料庫",
+      "needsLogin": "公開託管為主（私有站需企業/付費方案）",
+      "realtimeSync": "無（僅瀏覽器 localStorage）",
+      "maintenance": "中低（搭配 Git 版本控管與 Actions）",
+      "costAndLimits": "免費方案單站上限 1 GB、建議 repo 不超過 1 GB、月流量軟上限 100 GB、每小時 10 次建置軟上限；不可用於商業電商或 SaaS。",
+      "publicPermissions": "免費 repo 之 Pages 內容完全公開，嚴禁放入私密資料或 API Key。",
+      "bestFor": "純前端互動教材、知識網站、像素配色/鑲嵌工具、課程靜態專頁",
+      "source": { "title": "GitHub Pages Limits", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" }
+    },
+    {
+      "id": "google-sites",
+      "name": "Google Sites",
+      "role": "零程式碼網站入口與內容嵌入",
+      "needsBackend": "無",
+      "needsDatabase": "無（可嵌入 Google 表單/試算表/簡報）",
+      "needsLogin": "可設定公開或僅限特定 Google 網域/名單檢視",
+      "realtimeSync": "無（依賴嵌入的外部工具）",
+      "maintenance": "極低（拖放編輯）",
+      "costAndLimits": "計入 Google Drive 儲存空間；單站最高 10,000 頁、單頁 15,000 字元、最多 5 層子頁與 5 個自訂網域、單檔附件 20 MB。",
+      "publicPermissions": "支援校內網域限制或完全公開，適合做課程總入口。",
+      "bestFor": "教師課程入口網站、研習資源集散頁、嵌入既有的靜態互動工具或表單",
+      "source": { "title": "Google Sites Help", "url": "https://support.google.com/sites/" }
+    },
+    {
+      "id": "gas-sheets",
+      "name": "Google Apps Script (GAS) + Sheets",
+      "role": "輕量雲端程式與試算表資料讀寫",
+      "needsBackend": "內建 Google 雲端腳本執行環境",
+      "needsDatabase": "以 Google Sheets 充當輕量資料表",
+      "needsLogin": "可設為任何人可存取或僅限校內網域登入",
+      "realtimeSync": "弱（輪詢式更新，高併發易出現鎖定延遲）",
+      "maintenance": "中（需管理部署版本與執行身分權限）",
+      "costAndLimits": "單次執行上限 6 分鐘；每日觸發器總執行時間個人帳號 90 分鐘 / Workspace 6 小時；每日 URL Fetch 20,000（個人）/ 100,000（Workspace）；最多 20 個時間觸發器。",
+      "publicPermissions": "部署 Web App 時須謹慎區分「以部署者身分執行」與「以存取者身分執行」，並以虛構資料測試。",
+      "bestFor": "班級共評、簡易表單紀錄、抽籤與座位安排、無須自架伺服器的校務輕量小工具",
+      "source": { "title": "Apps Script Quotas", "url": "https://developers.google.com/apps-script/guides/services/quotas" }
+    },
+    {
+      "id": "netlify-vercel",
+      "name": "Netlify / Vercel",
+      "role": "現代前端部署與可選無伺服器函式（Serverless）",
+      "needsBackend": "可選（支援 Serverless / Edge Functions）",
+      "needsDatabase": "無內建核心關聯資料庫（可另接外部 DB 或套件）",
+      "needsLogin": "可整合外部身分驗證服務",
+      "realtimeSync": "需另接資料庫或即時服務",
+      "maintenance": "中（Git 自動預覽部署、環境變數管理）",
+      "costAndLimits": "Netlify 免費版每月 300 點（用罄暫停站台，預覽與表單提交免費）；Vercel Hobby 免費版限非商業個人使用，含 100 GB 傳輸、100 萬次函式呼叫、每日 100 次部署。",
+      "publicPermissions": "環境變數可安全存放伺服器端密鑰（不暴露於前端），公開站台檔案仍對所有人可見。",
+      "bestFor": "需要預覽網址、表單收集或輕量 API 代理的前端專案",
+      "source": { "title": "Netlify Docs & Vercel Limits", "url": "https://vercel.com/docs/limits" }
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase Hosting + Auth / Firestore",
+      "role": "具身分驗證、雲端資料庫與即時同步的完整應用平台",
+      "needsBackend": "可搭配 Cloud Functions（多需 Blaze 方案）",
+      "needsDatabase": "內建 Firestore / Realtime Database",
+      "needsLogin": "內建 Firebase Auth（Google/Email 等）",
+      "realtimeSync": "強（原生多人即時監聽同步）",
+      "maintenance": "高（須撰寫嚴謹 Security Rules、控管讀寫費用）",
+      "costAndLimits": "Hosting 免費 Spark 方案含 10 GB 儲存、單檔上限 2 GB、單專案最多 36 站；超出免費額度會停止部署或需升級 Blaze 按量付費。",
+      "publicPermissions": "高度仰賴 Firestore Security Rules 正確設定；規則過寬將導致全員資料外洩。",
+      "bestFor": "需要正式帳號登入、多人即時互動同步、跨裝置持久儲存的教學應用",
+      "source": { "title": "Firebase Hosting Quotas", "url": "https://firebase.google.com/docs/hosting/usage-quotas-pricing" }
+    },
+    {
+      "id": "ai-builtin-share",
+      "name": "AI 內建分享（Claude Artifacts / Gemini Canvas）",
+      "role": "快速互動原型驗證與即時課堂演示",
+      "needsBackend": "無自訂後端",
+      "needsDatabase": "無正式資料庫",
+      "needsLogin": "依平台規定（部分互動需檢視者登入該平台帳號）",
+      "realtimeSync": "無",
+      "maintenance": "極低（直接於對話迭代）",
+      "costAndLimits": "受限於原 AI 平台配額與連結有效性；外部帳號存取、客製網域與程式碼可攜性需事前查證。",
+      "publicPermissions": "連結公開性隨平台政策調整，不適合存放正式校務或長期教學主站。",
+      "bestFor": "課堂前快速測試互動點子、單次概念演示、確認需求後再轉正式開發",
+      "source": { "title": "Anthropic & Google Support Docs", "url": "https://support.anthropic.com/" }
+    }
+  ],
+  "questions": [
+    {
+      "id": "needsPersistentData",
+      "label": "需要持久儲存使用者輸入或紀錄（跨裝置保存）",
+      "hint": "例如：收集全班互評分數、登記表單、保存學習歷程；若僅需瀏覽器本機暫存（localStorage）則不必勾選。"
+    },
+    {
+      "id": "needsLogin",
+      "label": "需要使用者登入與個別身分權限控管",
+      "hint": "例如：區分教師管理端與學生端、僅限校內帳號讀取個人紀錄。"
+    },
+    {
+      "id": "needsRealtimeSync",
+      "label": "需要多人同時在線即時同步畫面或狀態",
+      "hint": "例如：全班同步搶答、即時協作白板、多人同步更新座位或儀表板。"
+    },
+    {
+      "id": "needsBackend",
+      "label": "需要伺服器端後端邏輯或保護私密 API Key",
+      "hint": "例如：呼叫需密鑰的外部 API、伺服器端驗證權限、排程處理資料。"
+    },
+    {
+      "id": "isPrototypeOnly",
+      "label": "目前僅需快速原型演示（驗證想法，暫不長期維運）",
+      "hint": "例如：下節課先展示概念互動模型，未來確認方向再正式建置。"
+    },
+    {
+      "id": "isPortalOnly",
+      "label": "主要目的是建立網站總入口或彙整嵌入資源",
+      "hint": "例如：把多個教材連結、簡報與表單整合在一個容易維護的首頁。"
+    }
+  ],
+  "presets": [
+    {
+      "id": "static",
+      "label": "情境 1：純靜態互動教材",
+      "answers": {
+        "needsPersistentData": false,
+        "needsLogin": false,
+        "needsRealtimeSync": false,
+        "needsBackend": false,
+        "isPrototypeOnly": false,
+        "isPortalOnly": false
+      }
+    },
+    {
+      "id": "records",
+      "label": "情境 2：班級表單與紀錄",
+      "answers": {
+        "needsPersistentData": true,
+        "needsLogin": false,
+        "needsRealtimeSync": false,
+        "needsBackend": true,
+        "isPrototypeOnly": false,
+        "isPortalOnly": false
+      }
+    },
+    {
+      "id": "sync",
+      "label": "情境 3：登入與多人同步",
+      "answers": {
+        "needsPersistentData": true,
+        "needsLogin": true,
+        "needsRealtimeSync": true,
+        "needsBackend": true,
+        "isPrototypeOnly": false,
+        "isPortalOnly": false
+      }
+    },
+    {
+      "id": "portal",
+      "label": "情境 4：課程入口網站",
+      "answers": {
+        "needsPersistentData": false,
+        "needsLogin": false,
+        "needsRealtimeSync": false,
+        "needsBackend": false,
+        "isPrototypeOnly": false,
+        "isPortalOnly": true
+      }
+    },
+    {
+      "id": "prototype",
+      "label": "情境 5：快速概念原型",
+      "answers": {
+        "needsPersistentData": false,
+        "needsLogin": false,
+        "needsRealtimeSync": false,
+        "needsBackend": false,
+        "isPrototypeOnly": true,
+        "isPortalOnly": false
+      }
+    }
+  ]
+}

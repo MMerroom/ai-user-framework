@@ -1,0 +1,578 @@
+{
+  "verifiedDate": "2026-12-04",
+  "pages": {
+    "tools": {
+      "id": "tools",
+      "index": "01",
+      "title": "AI 工具地圖",
+      "en": "AI Tool Landscape",
+      "colorToken": "cat-tools",
+      "lead": "盤點通用型與專項型 AI 工具的能力交集與定位差異。各工具功能高度重疊，選擇應依任務目標、資料來源、輸出格式、權限治理與成本結構而定，絕不宣稱單一品牌絕對優劣。",
+      "coreConcepts": [
+        {
+          "title": "五大通用型 AI 核心定位",
+          "body": "ChatGPT 擅長思考推演、課程設計、資料分析、多模態生成與工具整合；Gemini 深度銜接 Google 生態（Docs/Slides/Drive）與多模態處理；Claude 在長文結構整理、細緻程式編寫與互動原型具優勢；Gemini Notebook（原 NotebookLM）聚焦「指定來源（Source-Grounded）」的知識整理與附引言問答；Perplexity 著重即時網路搜尋與來源探索。"
+        },
+        {
+          "title": "專項型工具八大領域",
+          "body": "當任務對品質、可控性或格式有特定需求時，可搭配專項工具：圖像（ChatGPT / Midjourney / Adobe Firefly）、影片（Google Flow / Runway / Kling）、簡報（Gamma / Canva）、語音（ElevenLabs）、音樂（Suno / Udio）、互動原型（Claude Artifacts / Gemini Canvas）、程式開發代理（OpenAI Codex / Google Antigravity / Claude Code）、教學錄影剪輯（Guidde / Descript / CapCut / Screen Studio）。"
+        },
+        {
+          "title": "選型五軸原則（拒絕品牌排行榜）",
+          "body": "評估工具時不看網路主觀星等，而是核對五項客觀維度：1. 任務類型與品質要求；2. 輸入資料來源（本機、雲端硬碟或公開網頁）；3. 必要輸出格式與可編輯性；4. 帳號權限與隱私條款（是否用於訓練模型）；5. 免費額度、點數消耗與長期維護成本。"
+        }
+      ],
+      "comparison": {
+        "title": "五大通用型 AI 任務適配總覽（無主觀評分）",
+        "headers": ["工具", "核心強項與適用情境", "資料來源特性", "常見輸出與整合", "主要留意事項"],
+        "rows": [
+          ["ChatGPT", "思考討論、課程設計、分析、圖像生成、多工具整合", "對話上傳、連接工作區知識（Business/Enterprise）", "文字、程式、圖片、報表與檔案下載", "留意個人帳號資料訓練設定與高用量滾動上限"],
+          ["Gemini", "Google 生態整合、多模態（圖/音/影）理解", "Google Drive、Docs 與 Gemini Notebook 筆記本", "匯出至 Google Docs / Slides / Colab、Canvas 互動頁", "跨帳號權限不會自動互通；教育網域開關由管理員控制"],
+          ["Claude", "長篇文獻結構分析、規格編寫、程式碼與原型", "長文本、PDF、程式碼檔案", "Markdown、完整程式碼、Artifacts 互動元件", "長對話易觸及 5 小時與每週滾動配額上限"],
+          ["Gemini Notebook（原 NotebookLM）", "封閉指定來源的知識整理、語音摘要與學習輔助", "使用者上傳的 PDF / Docs / 網址（單來源最高 50 萬字或 200 MB）", "附段落引言的問答、Podcast 語音摘要、心智圖、學習卡", "回答高度依賴來源品質，摘要仍需人工確認事實"],
+          ["Perplexity", "即時網路搜尋、多來源快速探索與初步背景查證", "即時網路檢索與上傳輔助文件", "附連結引言的綜合整理與深度研究報告", "網路來源良莠不齊，重要條款與方案必點回官網原文查證"]
+        ]
+      },
+      "process": {
+        "title": "四步驟理性選型流程",
+        "steps": [
+          { "step": "1. 定義任務與資料敏感度", "detail": "先確認是否涉及學生個資或校內機密；若涉及，優先排除條款不明或預設訓練模型的免費工具。" },
+          { "step": "2. 盤點必要輸出格式", "detail": "確認成品是否需要可編輯原始檔（如 PPTX、SRT、HTML/JSON），避免選用鎖死在平台內的封閉輸出。" },
+          { "step": "3. 使用比較器檢視限制與來源", "detail": "透過本頁下方工具比較器並列 2–3 款候選工具，核對執行環境（如是否支援 Windows/Chromebook）與最新方案上限。" },
+          { "step": "4. 以虛構小樣本實測", "detail": "用一組非敏感測試素材實際跑完「輸入→生成→匯出」再決定是否導入正式教學。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "範例：規劃一門跨領域視覺課教材",
+          "detail": "先用 Perplexity 探索最新參考資料並點回原始官網核對 → 將確認後的 PDF 匯入 Gemini Notebook 整理重點講義 → 用 ChatGPT 或 Claude 設計教案與學習單 → 視覺插圖視授權需求選 Adobe Firefly 或 Midjourney。"
+        },
+        {
+          "title": "範例：判斷是否需要專項影片工具",
+          "detail": "若只是「操作軟體步驟教學」，應優先選教學錄影工具（如 Screen Studio / Descript / Guidde），而非耗費點數的生成式影片模型（Runway / Flow / Kling）。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-tools-1",
+          "q": "為什麼這個網站不給每個工具打星等或排名？",
+          "a": "AI 工具的功能與定價每隔數週就可能調整，且不同教師的作業系統（Windows / macOS / Chromebook）、學校網域政策與預算差異極大。虛構星等容易誤導決策；列出可查證的環境、限制與官方來源，才能協助使用者做出適合當下的判斷。"
+        },
+        {
+          "id": "faq-tools-2",
+          "q": "NotebookLM 跟 Gemini Notebook 是同一個工具嗎？",
+          "a": "依 2026-12-04 查證之 Google 官方資訊，NotebookLM 已逐步更名為 Gemini Notebook，核心定位維持「忠於指定來源（Source-Grounded）」的知識研究工作區，並加強與 Gemini App 的雙向整合。"
+        },
+        {
+          "id": "faq-tools-3",
+          "q": "如果表格中標記「待查證」代表不能用嗎？",
+          "a": "不是不能用，而是代表該細項（例如特定地區教育授權折扣或最新中文轉錄準確度）尚未有單一公開官方文件能保證適用於所有單位，建議正式採購或全面導入前先依官方頁面實測確認。"
+        }
+      ],
+      "sources": [
+        { "title": "OpenAI Pricing & Help Center", "url": "https://openai.com/pricing" },
+        { "title": "Google Gemini & NotebookLM Support", "url": "https://support.google.com/gemini/" },
+        { "title": "Anthropic Pricing & Docs", "url": "https://www.anthropic.com/pricing" },
+        { "title": "Perplexity Documentation", "url": "https://docs.perplexity.ai/" }
+      ],
+      "unverifiedNotes": "各工具於特定台灣校園網域或大量教育授權之實際開啟權限與報價，須由各校資訊組或代理商報價單進一步確認。"
+    },
+    "creation": {
+      "id": "creation",
+      "index": "02",
+      "title": "內容生成",
+      "en": "Content Creation",
+      "colorToken": "cat-creation",
+      "lead": "涵蓋文字、圖像、聲音、影片、簡報、程式與互動教材七大媒體類型。高品質的 AI 創作不是一鍵到位，而是遵循七步驟修訂循環，嚴格區分可編輯原始檔與成品，並落實五項品質查核。",
+      "coreConcepts": [
+        {
+          "title": "七步驟生成循環",
+          "body": "完整流程為「需求 → 素材 → 提示 → 生成 → 檢查 → 修訂 → 匯出」。多數失敗成品源於跳過前兩步（未釐清對象與參考素材）或跳過後兩步（未人工檢查與修訂即直接使用）。"
+        },
+        {
+          "title": "區分「可編輯原始檔」與「發布成品」",
+          "body": "務必同時保留可持續編修的原始檔（例如 Markdown 原稿、PPTX/Canva 專案、SVG/分層圖、HTML/JSON 原始碼、SRT 字幕與未壓縮工程檔）與面向觀眾的成品（PDF、JPG/WebP、壓縮後 MP4、線上發布頁），避免後續修正一個錯字就被迫全部重做。"
+        },
+        {
+          "title": "五大人工品質檢查軸線",
+          "body": "每份產出交付前至少核對五項：1. 事實正確性（數據、科學原理、專有名詞）；2. 視覺一致性（字體、色調、構圖風格不跳躍）；3. 可讀性（字級、對比度、手機螢幕閱讀體驗）；4. 著作權與授權（工具方案商用/公開教學條款與 AI 標示）；5. 可操作性（互動元件於鍵盤、觸控與低規格載具皆正常）。"
+        }
+      ],
+      "comparison": {
+        "title": "七類生成媒體之原始檔、成品與常見風險對照",
+        "headers": ["內容類型", "建議保留的可編輯原始檔", "常見交付成品", "最容易忽略的檢查重點"],
+        "rows": [
+          ["文字教材", "Markdown / Google Docs 原稿、參考來源清單", "網頁文章、PDF 講義、學習單", "事實幻覺、過時數據、繁簡用語混雜"],
+          ["圖像視覺", "提示詞紀錄、參考圖、分層檔（PSD/SVG/Canva）", "PNG / WebP / 高解析列印檔", "細節解剖結構錯誤（如植物葉脈/手指）、圖片內文字亂碼"],
+          ["聲音旁白", "校對後純文字稿、時間軸專案", "MP3 / WAV 音檔", "繁體中文多音字誤讀、專有名詞重音、未授權聲音複製"],
+          ["影片片段", "分鏡腳本、原始素材片段、剪輯工程檔", "壓縮 MP4、SRT 字幕、封面縮圖", "物理動作失真、浮水印殘留、單檔過大不利手機觀看"],
+          ["簡報講義", "結構大綱、PPTX / Google Slides / Canva 專案", "PDF 講義、課堂投影檔", "AI 自動排版字體過小、匯出後字型跑版"],
+          ["程式與互動教材", "Git 版本庫（HTML/CSS/JS + 獨立 JSON 資料）", "靜態網頁部署站（如 GitHub Pages）", "跨尺寸破版、無鍵盤操作、誤將 API Key 寫死前端"]
+        ]
+      },
+      "process": {
+        "title": "內容生成七步驟檢核流",
+        "steps": [
+          { "step": "1. 需求", "detail": "明確寫出受眾年段、學習目標、預計閱讀或操作時間與發布載具。" },
+          { "step": "2. 素材", "detail": "彙整已查證之課綱、參考文獻、配色規範或虛構範例資料，避免空手生成。" },
+          { "step": "3. 提示", "detail": "給出角色、格式、限制條件與禁止事項（如禁止捏造數據、須用繁體中文）。" },
+          { "step": "4. 生成", "detail": "產出 2–3 組候選草稿或局部模組，先驗證結構再展開細節。" },
+          { "step": "5. 檢查", "detail": "逐項檢核事實、視覺一致性、可讀性、著作權授權與可操作性。" },
+          { "step": "6. 修訂", "detail": "直接於可編輯原始檔進行人工微調或局部重新生成，不盲目整份重抽。" },
+          { "step": "7. 匯出", "detail": "輸出對應載具最佳化格式，妥善歸檔原始檔與版本編號。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "範例 1：拍攝技巧示範影片",
+          "detail": "針對「推軌、特寫、俯拍」撰寫分鏡腳本，透過影片生成工具產出短片段後，人工淘汰違反光影或運鏡原理的畫面，再加註繁體中文解說文字與 AI 生成標示，匯出適合手機播放的輕量 MP4。"
+        },
+        {
+          "title": "範例 2：自然科植物觀察示意圖",
+          "detail": "生成風格統一的觀察插圖後，必須由教師比對真實植物學特徵（葉序、花瓣數、根系型態），確認沒有「似是而非的科學幻覺」，並以向量工具另加精準繁體中文標示線，不依賴圖像模型直接畫中文字。"
+        },
+        {
+          "title": "範例 3：色彩互動教材",
+          "detail": "先確認色相/明度/彩度教學重點與色盲友善對比，以原型工具試做色盤互動，驗收操作流暢度後重構為結構清晰的 HTML/CSS/JS 專案保存。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-creation-1",
+          "q": "為什麼不要直接讓 AI 圖像工具在圖上寫繁體中文字？",
+          "a": "即便最新圖像模型已能拼出部分中文，遇到筆畫複雜字仍常出現錯字或變形，且文字與背景融合後無法單獨修改。較佳作法是生成乾淨底圖，再由簡報軟體、Canva、SVG 或網頁 HTML 疊加可編輯文字層。"
+        },
+        {
+          "id": "faq-creation-2",
+          "q": "使用免費方案生成的音樂、語音或圖片能公開放在教學網站嗎？",
+          "a": "必須逐一核對該工具的服務條款。例如 Suno 與 ElevenLabs 免費方案即明文限非商業用途，且部分工具要求保留歸屬標示；建議公開教材一律記錄工具名稱、方案與查證日期，並加註 AI 輔助生成說明。"
+        }
+      ],
+      "sources": [
+        { "title": "Adobe Firefly Help", "url": "https://helpx.adobe.com/firefly.html" },
+        { "title": "Runway Help Center", "url": "https://help.runwayml.com/" },
+        { "title": "Suno Help Center", "url": "https://help.suno.com/" },
+        { "title": "ElevenLabs Docs", "url": "https://elevenlabs.io/docs" }
+      ],
+      "unverifiedNotes": "各國著作權主管機關對於「人機共創教材」中 AI 生成比例之著作權登記判準持續演變，涉及出版或營利販售時請諮詢法務或參考最新主管機關函釋。"
+    },
+    "workflow": {
+      "id": "workflow",
+      "index": "03",
+      "title": "跨工具協作",
+      "en": "Cross-Tool Workflow",
+      "colorToken": "cat-workflow",
+      "lead": "單一工具難以完美包辦所有環節。成熟的 AI 使用者會以「研究 → 策劃 → 生成 → 開發 → 測試 → 發布 → 維護」串接多工具協作，明確控管資料權限邊界，並在每個交接點設置人工驗收。",
+      "coreConcepts": [
+        {
+          "title": "七階段協作鏈與四欄位交接規範",
+          "body": "從研究、策劃、生成、開發、測試、發布到維護，每一個步驟都必須清楚寫下四個要素：1. 輸入（Input）；2. 輸出（Output）；3. 使用工具（Tool）；4. 人工驗收點（Human Checkpoint）。缺少驗收點的長鏈流程會讓前期小錯誤在後期放大。"
+        },
+        {
+          "title": "資料來源多樣性與權限隔離觀念",
+          "body": "專案資料可能分散在本機資料夾、Google Drive、GitHub Repository 或指定參考文獻中。切勿假設跨帳號或跨平台權限會自動共享——例如學校 Workspace 的 Drive 檔案，無法被個人帳號的 AI 或未授權代理直接讀取。"
+        },
+        {
+          "title": "模組化交接降低工具鎖定風險",
+          "body": "步驟之間優先使用開放、純文字且可版本控制的交接格式（如 Markdown 規格、JSON 資料檔、CSV、SRT 字幕、標準圖片/音訊），即使未來替換其中任一 AI 工具，既有成果依然可無縫延續。"
+        }
+      ],
+      "comparison": {
+        "title": "常見資料來源環境與跨工具交接權限比較",
+        "headers": ["資料存放位置", "主要優點", "跨工具存取邊界", "常見交接風險與對策"],
+        "rows": [
+          ["本機資料夾（Workspace）", "檔案主權完整、便於程式代理直接讀寫與本機測試", "雲端對話 AI 無法自動同步，須手動上傳或透過本機代理", "對策：以獨立資料夾管理專案，不混雜其他網站檔案"],
+          ["Google Drive / Workspace", "教師熟悉、易與 Docs/Slides/Gemini 整合", "個人與校內網域權限隔離，外部工具需 OAuth 授權", "對策：只分享必要資料夾，絕不開「知道連結即可編輯」給公開檔案"],
+          ["GitHub Repository", "完整版本歷史、分支審查、可直接部署 Pages", "公開 repo 所有內容對全世界可見（含歷史紀錄）", "對策：將私密草稿與 .env 排除在 git 之外，定期標籤化版本"],
+          ["指定文獻 / PDF 集合", "適合導入 Gemini Notebook 做高可信度來源研究", "僅為靜態快照，不會自動隨官網更新", "對策：為每份參考來源標註查證日期與原始 URL"]
+        ]
+      },
+      "process": {
+        "title": "本網站實際跨工具協作示範（四角色分工）",
+        "steps": [
+          { "step": "1. ChatGPT｜策略策劃", "detail": "輸入：教學需求與設計願景 → 輸出：00–08 完整規格與內容種子 → 人工驗收：確認定位正確、八大面向完整。" },
+          { "step": "2. Antigravity｜查證開發與實測", "detail": "輸入：規格包與獨立工作區 → 輸出：官方查證紀錄、site/ 網站、測試報告與截圖 → 人工驗收：檢查畫面、互動與未解決事項。" },
+          { "step": "3. GitHub Pages｜獨立發布", "detail": "輸入：經批准之 site/ 專案與新 repo → 輸出：正式公開網址與版本標籤 → 人工驗收：確認正式網址載入、手機操作正常。" },
+          { "step": "4. Mobi｜雙週研究與更新提案", "detail": "輸入：目前基準版本與 08_UPDATE_SCHEMA.json → 輸出：待審區更新提案 JSON → 人工驗收：核對差異後再交 Antigravity 合併測試。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "使用下方「流程組合器」設計自己的協作藍圖",
+          "detail": "您可以直接載入內建三套教學實戰範本，或自由新增、上下調整步驟順序、填寫人工驗收點，並一鍵複製或匯出標準 JSON 檔保存於專案中。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-workflow-1",
+          "q": "為什麼每個步驟都要寫「人工驗收點」，不能全自動跑完嗎？",
+          "a": "AI 在研究可能引用二手舊資料、生成可能跑版、部署可能誤開公開權限。在關鍵節點保留 1–2 分鐘的人工核對，比發布後發生錯誤或個資外洩才補救省力得多。"
+        },
+        {
+          "id": "faq-workflow-2",
+          "q": "協作流程一定要用很多付費工具嗎？",
+          "a": "不需要。本網站即採純靜態 HTML/CSS/JS + JSON + GitHub Pages 架構，不需付費 API、後端或資料庫就能穩定運行；重點在於把對的任務交給合適的工具與格式。"
+        }
+      ],
+      "sources": [
+        { "title": "GitHub Documentation", "url": "https://docs.github.com/" },
+        { "title": "Google Antigravity Official", "url": "https://antigravity.google/" },
+        { "title": "本專案規格 02_CONTENT.md 與 06_DEPLOYMENT.md", "url": "https://docs.github.com/en/pages" }
+      ],
+      "unverifiedNotes": "不同機構對雲端儲存（Google Drive / GitHub）之資安白名單與外網連線政策各異，跨工具整合前請先確認校內網路政策。"
+    },
+    "deployment": {
+      "id": "deployment",
+      "index": "04",
+      "title": "部署與發布",
+      "en": "Deployment & Publishing",
+      "colorToken": "cat-deployment",
+      "lead": "釐清「生成 ≠ 儲存 ≠ 部署 ≠ 發布」四個容易混淆的階段，理解前端、後端、資料庫與 API 分工，並透過比較表與部署決策器選出成本、權限與維護最平衡的託管方案。",
+      "coreConcepts": [
+        {
+          "title": "四階段關鍵區分：生成 ≠ 儲存 ≠ 部署 ≠ 發布",
+          "body": "「生成」是在 AI 對話中產出程式碼或內容；「儲存」是將檔案妥善保存在本機或版本庫（GitHub repo）；「部署（Deploy）」是把檔案放上可執行的託管伺服器並建置完成；「發布（Publish）」則是確認權限、測試通過後正式將網址公開給目標受眾。跳過儲存與測試直接公開是常見維運災難來源。"
+        },
+        {
+          "title": "網頁系統六大基礎積木",
+          "body": "HTML 負責文件語意與結構、CSS 負責外觀排版與響應式呈現、JavaScript 負責瀏覽器端互動邏輯；後端（Backend）負責伺服器端權限驗證與商業邏輯；資料庫（Database）負責持久保存與查詢資料；API 則是不同系統或前後端溝通的標準介面。"
+        },
+        {
+          "title": "架構選型原則與公開靜態檔紅線",
+          "body": "純靜態互動教材優先選 GitHub Pages；輕量表單與試算表紀錄可評估 GAS + Sheets；複雜登入與多人即時同步評估 Firebase（Hosting + Auth + Firestore）；彙整多個連結的入口頁用 Google Sites 或自建首頁；單次點子驗證可用 AI 內建分享（Claude Artifacts / Gemini Canvas，但須查證權限與可攜性）。絕對不得將私密資料、學生名單或 API Key 放進公開靜態檔！"
+        }
+      ],
+      "comparison": {
+        "title": "六大部署與發布平台客觀比較（2026-12-04 查證）",
+        "headers": ["平台", "後端 / 資料庫", "登入與同步", "官方方案限制摘要", "適用情境與公開權限提醒"],
+        "rows": [
+          ["GitHub Pages", "無（純靜態）", "無內建登入 / 無即時同步", "單站上限 1 GB、建議 repo ≤ 1 GB、月流量軟上限 100 GB、每小時 10 次建置軟上限；禁止商業 SaaS", "靜態互動與知識站首選；免費 repo 內容完全公開"],
+          ["Google Sites", "無（可嵌入 Google 服務）", "支援指定網域/名單檢視", "計入 Drive 空間；最多 10,000 頁、單頁 15,000 字元、5 層子頁、附件 20 MB", "教師課程總入口與資源彙整；維護門檻最低"],
+          ["GAS + Google Sheets", "雲端腳本 + 試算表充當資料表", "可限校內帳號；高併發同步弱", "單次執行 6 分鐘；每日觸發總計 90 分鐘（個人）/ 6 小時（Workspace）；最多 20 個時間觸發器", "輕量共評/抽籤/表單紀錄；部署身分權限須用虛構資料測試"],
+          ["Netlify / Vercel", "支援 Serverless / Edge Functions", "需另接驗證與外部 DB", "Netlify 免費 300 點/月（用完暫停）；Vercel Hobby 限非商業個人，100 GB 傳輸、100 萬次函式呼叫", "需預覽網址、表單或伺服器端 API 代理的前端專案"],
+          ["Firebase Hosting + Auth/Firestore", "Cloud Functions + Firestore", "內建登入與強多人即時同步", "Hosting 免費 Spark 含 10 GB 儲存、單檔 2 GB、最多 36 站；超額須清理或升級 Blaze 按量計費", "正式登入與即時協作應用；高度依賴 Security Rules 安全規則"],
+          ["AI 內建分享（Artifacts / Canvas）", "無自訂後端與資料庫", "部分互動需檢視者登入該 AI 平台", "受平台連結政策、額度與匯出格式限制（可攜性待依專案查證）", "快速課堂原型驗證，不建議作為長期主站"]
+        ]
+      },
+      "process": {
+        "title": "安全部署五步驟標準作業",
+        "steps": [
+          { "step": "1. 使用部署決策器確認架構", "detail": "先釐清是否真的需要資料庫、登入與即時同步；能用純靜態解決就不增加後端維護負擔。" },
+          { "step": "2. 掃描密鑰與敏感資料", "detail": "確認前端 HTML/JS/JSON 與 Git 紀錄中不含任何 API Key、真實學生資料或私密草稿。" },
+          { "step": "3. 本機 HTTP Server 預覽與多尺寸測試", "detail": "不可只用 file:// 雙擊開啟；須透過本機 HTTP 伺服器驗證 fetch 載入、相對路徑、深連結與 360–1440 px 顯示。" },
+          { "step": "4. 建立獨立專案與發布來源", "detail": "使用獨立 GitHub repo（不覆寫既有網站），以 site/ 內容搭配 Actions 或發布分支部署。" },
+          { "step": "5. 正式網址驗收與版本標籤", "detail": "核對正式 URL 的子路徑資源、手機實測操作，並打上版本標籤（如 v1.0.0）以利日後回復。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "範例：為什麼本網站選用 GitHub Pages 而非資料庫？",
+          "detail": "本網站目標是長期知識導航與純前端互動（自我檢核僅存於瀏覽器 localStorage，不收個資），採用 GitHub Pages 即可達成零後端維護、高穩定度、免費版本控管與完整資料可攜性。"
+        },
+        {
+          "title": "範例：何時該從 GAS 升級到 Firebase？",
+          "detail": "若僅是 30 人班級非同步填寫共評表單，GAS + Sheets 已足夠；若需要 100 人同時毫秒級同步更新畫面、細緻角色權限控管與離線快取，則應評估 Firebase Auth + Firestore。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-deploy-1",
+          "q": "為什麼 GitHub Pages 上面不能把付費 AI API Key 寫在 JavaScript 裡？",
+          "a": "任何部署在前端靜態檔案（HTML/CSS/JS）的文字，只要使用者開啟瀏覽器開發者工具即可完整看到。一旦把 API Key 寫在前端，任何人都可盜用該密鑰產生高額帳單。"
+        },
+        {
+          "id": "faq-deploy-2",
+          "q": "為什麼規格建議使用 Hash 路由（例如 #/tools）部署到 GitHub Pages？",
+          "a": "GitHub Pages 為純靜態檔案伺服器，且專案網站常掛在子路徑（如 username.github.io/ai-user-framework/）。使用相對路徑與 Hash 路由可確保使用者重新整理任何深連結時，都不會出現 404 找不到頁面的錯誤。"
+        }
+      ],
+      "sources": [
+        { "title": "GitHub Pages Limits", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits" },
+        { "title": "Google Sites Help", "url": "https://support.google.com/sites/" },
+        { "title": "Google Apps Script Quotas", "url": "https://developers.google.com/apps-script/guides/services/quotas" },
+        { "title": "Netlify Docs", "url": "https://docs.netlify.com/" },
+        { "title": "Vercel Limits", "url": "https://vercel.com/docs/limits" },
+        { "title": "Firebase Hosting Quotas", "url": "https://firebase.google.com/docs/hosting/usage-quotas-pricing" }
+      ],
+      "unverifiedNotes": "Netlify 點數費率與 Firebase Blaze 隨用隨付細項隨官方調整，啟動需綁定信用卡之付費層級前請務必設定預算警示（Budget Alerts）。"
+    },
+    "agent": {
+      "id": "agent",
+      "index": "05",
+      "title": "AI Agent",
+      "en": "AI Agents & Automation",
+      "colorToken": "cat-agent",
+      "lead": "區分對話式 AI、自主 AI Agent 與規則式流程自動化（n8n / Make / Zapier），掌握委派任務規格六要素與不可逆操作停止條件，讓人類穩居最終驗收與決策位置。",
+      "coreConcepts": [
+        {
+          "title": "對話式 AI vs. AI Agent vs. 流程自動化",
+          "body": "「對話式 AI」是由人一步步提問並手動串接結果；「AI Agent」是在授權環境中自主規劃、讀寫檔案、執行測試、依錯誤訊息修正，最後交由人類驗收；而 n8n、Make、Zapier 屬於「流程自動化工具」，擅長依預先設定的觸發條件與節點穩定重複執行，與能自主除錯規劃的程式代理不完全等同（即使近期自動化工具已加入 AI 節點）。"
+        },
+        {
+          "title": "主流代理與協作角色光譜",
+          "body": "程式代理相關工具包含 OpenAI Codex、Google Antigravity 與 Anthropic Claude Code，能深入專案目錄操作程式碼、終端機與測試；ChatGPT Work 為面向組織與多步驟知識任務的綜合工作代理；Mobi 則為本專案定義的「持續研究協作角色」，專門定期追蹤官方異動並輸出結構化更新提案，不直接改動網站程式碼。"
+        },
+        {
+          "title": "委派任務規格六要素（避免失控的關鍵）",
+          "body": "交辦任何 Agent 任務前，應寫清六要素：1. 目標（要解決什麼問題）；2. 輸入（可讀取的檔案與參考範圍）；3. 限制（不改既有專案、不用付費 API、不捏造數據）；4. 交付物（明確檔案清單與格式）；5. 測試（具體驗證方式與邊界情境）；6. 停止條件（遇到登入、外部授權、費用、公開發布、覆寫、刪除或工作區外異動時立即停止請示）。"
+        }
+      ],
+      "comparison": {
+        "title": "代理與自動化工具執行能力及授權面向比較",
+        "headers": ["工具／類型", "執行環境", "檔案與終端機", "瀏覽器與測試", "Git 與授權邊界"],
+        "rows": [
+          ["Google Antigravity", "本機桌面 IDE / CLI（具沙盒控制）", "可直接讀寫授權工作區檔案並執行本機命令", "內建瀏覽器代理可實測介面與截圖", "可整合 Git；公開發布、刪除、登入與工作區外異動須人工確認"],
+          ["OpenAI Codex", "雲端沙盒與本機代理整合", "理解程式碼庫、修改多檔並執行測試指令", "依配置可執行自動化測試腳本", "可產出 Diff/PR；須授權指定 repo 並由人審核合併"],
+          ["Claude Code", "本機終端機（CLI）與 IDE", "直接讀寫本機檔案與執行 Shell 指令", "可驅動測試套件與驗證工具", "內建指令權限確認機制，適合熟悉 CLI 與 Git 之開發者"],
+          ["ChatGPT Work", "雲端工作區（搭配本機/雲端連接器）", "以文件、試算表、研究與資料分析為主", "支援多步驟網路研究與資料視覺化", "受組織 RBAC、SSO 與管理員連接器權限控管"],
+          ["Mobi（專案協作角色）", "研究對話／排程提示驅動", "僅讀取指定版本基準與 Schema，不寫入網站", "不操作正式站台", "只輸出待審區提案 JSON，必須經人審核再交開發代理合併"],
+          ["n8n / Make / Zapier", "自架主機（n8n）或純雲端（Make/Zapier）", "以 API / Webhook / SaaS 模組為主，無完整本機開發環境", "以節點測試與錯誤分支為主", "透過 OAuth/API Key 串接，須嚴守最小權限原則"]
+        ]
+      },
+      "process": {
+        "title": "安全委派 Agent 四階段循環",
+        "steps": [
+          { "step": "1. 建立隔離工作區與規格檔", "detail": "先建立獨立資料夾（不與既有正式專案混放），放入需求、設計、互動與驗收清單。" },
+          { "step": "2. 設定清楚紅線與停止條件", "detail": "明定安全可逆操作可自主完成；凡遇外部授權、付費、公開部署、覆寫或刪除即停止請示。" },
+          { "step": "3. 檢視實測證據而非口頭回報", "detail": "要求 Agent 提供本機預覽指令、跨尺寸截圖、測試報告與未解決問題，不接受未實測卻列通過。" },
+          { "step": "4. 人工核准後執行外部動作", "detail": "確認本機成果無誤後，再單獨授權建立獨立 repo 或公開發布。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "範例：班級座位系統的虛構資料測試原則",
+          "detail": "委派 Agent 開發座位編排或共評系統時，輸入名單必須全面使用虛構資料（Student A/B、DEMO-001/002）於隔離測試環境驗證功能；交付報告時明確標註「僅完成虛構資料測試，不宣稱已正式部署至校內環境」。"
+        },
+        {
+          "title": "範例：本網站的雙代理分工（Antigravity × Mobi）",
+          "detail": "開發與測試交給具備檔案與瀏覽器能力的 Antigravity；雙週外部資訊追蹤交給專責研究的 Mobi 角色，兩者之間以 `08_UPDATE_SCHEMA.json` 與人工審核作為安全閘門。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-agent-1",
+          "q": "為什麼自動化工具（n8n / Make / Zapier）不等同於自主 AI Agent？",
+          "a": "流程自動化工具的強項是「確定性、可重複的規則管線」（例如收到表單就寫入試算表並寄信）；而程式/工作型 AI Agent 能在開放任務中自主規劃步驟、讀懂報錯並迭代修正程式碼。兩者常互補而非互相取代。"
+        },
+        {
+          "id": "faq-agent-2",
+          "q": "教師不會寫程式，也能安全使用程式 Agent 嗎？",
+          "a": "可以，關鍵不是會背語法，而是會寫「清楚的需求與驗收標準」，並嚴格遵守：使用獨立測試資料夾、只用虛構資料、先在本機預覽看畫面與測功能、未經確認不公開部署。"
+        }
+      ],
+      "sources": [
+        { "title": "Google Antigravity Official", "url": "https://antigravity.google/" },
+        { "title": "OpenAI API & Codex Docs", "url": "https://platform.openai.com/docs" },
+        { "title": "Anthropic Claude Docs", "url": "https://docs.anthropic.com/" },
+        { "title": "n8n Official Documentation", "url": "https://docs.n8n.io/" },
+        { "title": "Make Help Center", "url": "https://www.make.com/en/help" },
+        { "title": "Zapier Help", "url": "https://zapier.com/help" }
+      ],
+      "unverifiedNotes": "各代理工具的沙盒預設權限與企業合規認證隨版本持續更新，導入校務內部網路前請與資訊安全承辦單位核對。"
+    },
+    "tutorial": {
+      "id": "tutorial",
+      "index": "06",
+      "title": "教學內容再製",
+      "en": "Tutorial Repurposing",
+      "colorToken": "cat-tutorial",
+      "lead": "將一次螢幕操作錄影轉化為高可讀性的教學影片、校正字幕（SRT）與圖文步驟手冊；並透過四種去識別化隱私示範，落實「錄製前即改用虛構資料」的黃金守則。",
+      "coreConcepts": [
+        {
+          "title": "螢幕錄影再製七步驟標準管線",
+          "body": "完整再製流程為：「螢幕錄影＋口述 → 逐字稿 → 剪輯停頓／失誤 → 字幕修正 → 放大游標與步驟標示 → 旁白／翻譯 → 匯出影片、SRT 與圖文手冊」。一次錄製即可產出多格式學習資源，大幅降低重工。"
+        },
+        {
+          "title": "四大教學錄影與剪輯工具定位（不猜測研習未知工具）",
+          "body": "Guidde 偏向自動擷取點擊步驟產出步驟式教學影片與圖文手冊；Descript 偏向「編輯逐字稿即剪輯影片」快速刪去停頓與口誤；Screen Studio 偏向高質感螢幕錄影與游標自動平滑放大（已查證僅支援 macOS，無 Windows 版本）；CapCut 偏向跨平台通用時間軸剪輯與字幕後製。若既有研習場次未明示使用工具，則保持未知、不作臆測。"
+        },
+        {
+          "title": "隱私處理四法與「代碼化不必然匿名」警示",
+          "body": "實務上應明確區分四種處理方式：1. 畫面遮蔽（馬賽克/色塊）；2. 代碼替換（將姓名改為 Student A/B、座號改為 DEMO-001/002、分數改為虛構數字）；3. 介面重建（獨立測試帳號與虛構資料）；4. 語音去識別化（重錄旁白或經授權之合成語音）。務必記住：「代碼化不必然等於匿名」，若保留真實分數排序或特殊備註仍可能被反推。最安全策略永遠是錄製前即使用虛構資料，並於發布前逐項檢查每幀畫面、音訊、字幕、縮圖與匯出檔。"
+        }
+      ],
+      "comparison": {
+        "title": "教學錄影與再製工具定位及作業系統比較（2026-12-04 查證）",
+        "headers": ["工具", "核心定位", "支援作業系統", "方案摘要", "隱私與使用注意事項"],
+        "rows": [
+          ["Guidde", "步驟式教學影片與圖文手冊自動產生", "瀏覽器擴充（Chrome/Edge/Firefox）＋桌面 App", "Free 最多 25 支指南；Pro / Business / Enterprise 席次訂閱", "擷取畫面會上傳雲端，錄製前必切至虛構測試資料"],
+          ["Descript", "以逐字稿編輯快速剪輯停頓、失誤與字幕", "Windows、macOS 桌面版與桌面網頁版（不支援行動/Chromebook 完整編輯）", "Free 有限額度；Hobbyist / Creator / Business / Enterprise", "轉錄經雲端處理，禁傳真實學生錄影；繁中專有名詞需人工校字"],
+          ["Screen Studio", "高質感螢幕錄影與游標自動放大呈現", "僅支援 macOS（建議 macOS 13.1 Ventura 以上；無 Windows 版）", "訂閱制（提供學生與教育工作者折扣）；匯出需有效訂閱", "本機錄製算繪減少上傳風險；Windows 與 Chromebook 教師不適用"],
+          ["CapCut", "跨平台通用剪輯、字幕與馬賽克遮蔽", "Windows、macOS、iOS、Android、網頁版", "Free 基本功能；CapCut Pro（含 100GB 雲端與進階 AI 工具）與 Teams", "雲端 AI 功能涉及素材上傳；動態畫面遮罩須逐幀檢查避免漏遮"]
+        ]
+      },
+      "process": {
+        "title": "從錄影到多格式交付七步驟",
+        "steps": [
+          { "step": "1. 錄製前環境與資料清理", "detail": "切換乾淨測試帳號、載入 Student A/B 與 DEMO-001/002 虛構資料、關閉通知並隱藏個人書籤列。" },
+          { "step": "2. 螢幕錄影＋口述", "detail": "以 1080p 清晰解析度搭配穩定收音錄製，操作停頓 1–2 秒以便後續裁切。" },
+          { "step": "3. 轉出逐字稿", "detail": "產生初版逐字稿，順便檢視口述過程是否不慎說出真實姓名或班級資訊。" },
+          { "step": "4. 剪輯停頓與失誤", "detail": "刪減冗長等待、口誤與重複畫面，讓教學節奏緊湊清晰。" },
+          { "step": "5. 字幕修正與游標標示", "detail": "人工校正繁體中文專有名詞字幕，放大關鍵按鈕與游標路徑幫助學生跟上。" },
+          { "step": "6. 旁白與多語翻譯（選用）", "detail": "視需求重錄清晰旁白或產出多語字幕／配音，語音素材嚴守授權與去識別化。" },
+          { "step": "7. 匯出與隱私終檢", "detail": "同時產出 MP4、SRT 字幕與圖文手冊，逐幀查核畫面、音訊、字幕、縮圖與檔案中繼資料後才發布。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "互動體驗：下方「四種虛構資料隱私處理示範」",
+          "detail": "請直接切換「原始虛構模擬 / 畫面遮蔽 / 代碼替換 / 介面重建」四種模式，實際對比畫面差異、各做法的盲點與發布前檢核清單。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-tutorial-1",
+          "q": "已經不小心把真實學生名單錄進去了，用馬賽克遮起來上傳雲端 AI 工具上字幕可以嗎？",
+          "a": "強烈不建議。第一，未遮蔽前的原始檔絕不應上傳任何雲端工具；第二，即使本機先加遮蔽再上傳，只要漏遮 1 幀或縮圖沒改仍可能外洩。最保險也最省時的做法是用虛構資料重錄該段落。"
+        },
+        {
+          "id": "faq-tutorial-2",
+          "q": "為什麼說「代碼替換（Student A / DEMO-001）」不必然等於匿名？",
+          "a": "匿名是指在合理努力下無法辨識回特定個人。如果表格只改了名字，卻保留真實座號順序、唯一請假紀錄或班上唯一考 99 分的成績，認識該班的人依然能輕易對應出是誰。因此教學示範應連同分數與備註全面虛構化。"
+        }
+      ],
+      "sources": [
+        { "title": "Guidde Help Center", "url": "https://help.guidde.com/" },
+        { "title": "Descript Help Center", "url": "https://help.descript.com/" },
+        { "title": "Screen Studio Guide", "url": "https://screen.studio/guide" },
+        { "title": "CapCut Help Center", "url": "https://www.capcut.com/help" }
+      ],
+      "unverifiedNotes": "研習場次既有示範所使用的實際錄影軟體未知，本頁不作猜測；CapCut 各區域免費版 SRT 匯出權限與 Descript 繁體中文自動刪贅字精準度建議實機測試。"
+    },
+    "safety": {
+      "id": "safety",
+      "index": "07",
+      "title": "AI 安全素養",
+      "en": "AI Safety & Literacy",
+      "colorToken": "cat-safety",
+      "lead": "安全不是開發完成後才補上的附錄，而是貫穿六階段的底層習慣。涵蓋最小權限、帳號隔離、敏感資料與 API Key 防護、來源查證、著作權標示、人工驗收與版本回復九大守則。",
+      "coreConcepts": [
+        {
+          "title": "權限與資料三防線：最小權限、帳號隔離、敏感資料不公開",
+          "body": "1. 最小權限：只授權工具存取完成任務所需的最小資料夾或權限範圍；2. 帳號隔離：將個人娛樂帳號、校務管理帳號與公開示範/測試帳號分開管理；3. 敏感資料不公開：學生個資、成績、醫療輔導紀錄與私密草稿絕不進入公開靜態檔、公開 GitHub repo 或未核准的雲端模型對話。"
+        },
+        {
+          "title": "技術與內容三原則：API Key 防護、來源查證、著作權與 AI 標示",
+          "body": "1. 避免 API Key 入前端：金鑰僅能存於受保護的伺服器端環境變數，切勿寫進瀏覽器可檢視的 HTML/JS；2. 來源查證：區分官網一手文件與二手轉載，記錄查證日期，不捏造數據或評分；3. 著作權與 AI 生成標示：遵守工具商用/教學條款與原素材授權，對 AI 輔助生成內容清楚標示。"
+        },
+        {
+          "title": "營運與代理三守則：人工驗收、版本回復、Agent 外部操作需批准",
+          "body": "1. 人工驗收：任何交付成果皆須經人核對事實、畫面與功能測試證據；2. 版本回復：以 Git 版本控制、版本標籤（Tag）與待審區（staging）機制確保出錯可立即回復；3. Agent 外部發布與不可逆操作需批准：凡涉及登入、外部授權、費用支出、公開發布、覆寫或刪除既有專案，Agent 必須先停下取得明確批准。"
+        }
+      ],
+      "comparison": {
+        "title": "九大 AI 安全素養紅線與實作檢核對照",
+        "headers": ["安全面向", "高風險NG行為", "正確實作做法", "對應階段"],
+        "rows": [
+          ["最小權限", "把整個 Google Drive 根目錄或管理員權限授權給外部工具", "僅授權單一獨立工作區或測試資料夾", "需求 / 整合 / 代理"],
+          ["帳號隔離", "用校務真實帳號錄教學片或直接測試未驗證腳本", "建立獨立測試設定檔與測試帳號", "生成 / 教學再製"],
+          ["敏感資料不公開", "將真實學生名單放進公開 GitHub Pages JSON 或截圖", "全面使用虛構資料（Student A/B、DEMO-001）", "全階段"],
+          ["避免 API Key 入前端", "把 OpenAI / Gemini API Key 直接貼在前端 app.js 呼叫", "純靜態站不使用付費 API；需呼叫時必經後端環境變數代理", "開發 / 部署"],
+          ["來源查證", "直接照抄 AI 生成的工具價格與功能評分表", "回查官方文件、標記查證日期、未知項目明示待查證", "研究 / 維護"],
+          ["著作權與授權", "未確認免費方案條款就將 AI 音樂/圖像用於營利或未標示", "核對方案授權範圍並保留查證紀錄", "內容生成 / 發布"],
+          ["AI 生成標示", "將 AI 生成示範影像偽裝為真實紀錄照片或實景拍攝", "於圖說或頁尾清楚標示 AI 輔助生成", "內容生成 / 發布"],
+          ["人工驗收與 Agent 批准", "讓 Agent 未經確認就直接覆寫既有網站或推送公開部署", "先本機預覽與測試報告驗收，經人工明確核准再部署", "代理執行 / 發布"],
+          ["版本回復", "直接覆寫線上正式檔且無備份與變更紀錄", "採 Git 版本控管、版本標籤、Mobi 待審區＋Schema 驗證", "部署 / 維護"]
+        ]
+      },
+      "process": {
+        "title": "發布前安全五分鐘快速體檢",
+        "steps": [
+          { "step": "1. 搜查敏感字詞與密鑰", "detail": "檢查專案所有檔案不含真實姓名、學號、信箱、密碼、token 或 API Key。" },
+          { "step": "2. 檢查外部網路請求", "detail": "透過瀏覽器開發者工具 Network 分頁確認無非必要第三方追蹤器或不明外部腳本。" },
+          { "step": "3. 驗證所有外部來源連結", "detail": "確認工具說明皆附官方來源網址與查證日期，未確認資訊清楚標記。" },
+          { "step": "4. 驗證更新提案 Schema", "detail": "任何外部研究提案（如 Mobi 提案）須通過 08_UPDATE_SCHEMA.json 驗證並經人工審核才能合併。" },
+          { "step": "5. 確認隔離發布與回復路徑", "detail": "核對部署目標為獨立 repo（不覆寫既有網站），並記錄目前版本標籤與回復步驟。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "範例：Mobi 提案待審區與 Schema 防護機制",
+          "detail": "本專案在專案根目錄設置 staging/ 待審區與驗證腳本，任何不符合 08_UPDATE_SCHEMA.json（例如缺少官方來源 URL、日期格式錯誤或分類不在八大類 enum 內）的提案都會被直接拒絕，避免未查證內容混入正式網站。"
+        },
+        {
+          "title": "範例：零追蹤器、零非必要外部請求設計",
+          "detail": "本網站不嵌入第三方廣告分析腳本或非必要外部 CDN 字體/函式庫，保護造訪教師與學生的瀏覽隱私，同時確保校園防火牆環境下仍可順暢載入。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-safety-1",
+          "q": "本網站的「能力自我檢核」勾選紀錄會傳送到伺服器嗎？",
+          "a": "不會。所有勾選狀態與流程組合器草稿僅存於您自己瀏覽器的本機儲存空間（localStorage），您可以隨時一鍵重設清除，網站完全不收集任何個人資料。"
+        },
+        {
+          "id": "faq-safety-2",
+          "q": "如果不小心把密鑰提交到公開的 GitHub Repository 怎麼辦？",
+          "a": "請立即至對應服務後台「撤銷並重新產生（Revoke & Rotate）」該組金鑰！只刪除檔案並做新一次 commit 是不夠的，因為公開 repo 的 Git 歷史紀錄仍保留舊金鑰。"
+        }
+      ],
+      "sources": [
+        { "title": "OWASP Top 10 / Frontend Security Basics", "url": "https://owasp.org/www-project-top-ten/" },
+        { "title": "GitHub Secret Scanning & Security Docs", "url": "https://docs.github.com/en/code-security" },
+        { "title": "JSON Schema 2020-12 Specification", "url": "https://json-schema.org/draft/2020-12/json-schema-core" }
+      ],
+      "unverifiedNotes": "各級學校對生成式 AI 導入教學與個資保護之校內行政審查流程依主管教育機關最新指引為準，實施前請核對所屬機關規定。"
+    },
+    "cases": {
+      "id": "cases",
+      "index": "08",
+      "title": "實踐案例庫",
+      "en": "Practice Case Library",
+      "colorToken": "cat-cases",
+      "lead": "彙整五個涵蓋純前端互動教材、共評表單系統、影音教材、螢幕錄影再製與本網站生命週期的實作案例。所有案例皆為工作流程示意，協助您依任務類型對照架構選型與人工驗收點。",
+      "coreConcepts": [
+        {
+          "title": "從任務類型反推架構，而非先挑熱門工具",
+          "body": "案例 A 到案例 E 橫跨純靜態前端（GitHub Pages）、輕量雲端紀錄（GAS + Sheets）、多媒體教學資產與代理協作網站。閱讀案例時，重點在於觀察「為什麼這個需求選這個架構」以及「如果忽略了某個限制會發生什麼事」。"
+        },
+        {
+          "title": "案例為工作流程示意，不臆測實際上線狀態",
+          "body": "依本網站嚴謹查證原則，各案例忠實呈現規劃邏輯、技術選型理由、虛構資料測試策略與安全注意點，絕不對外宣稱未經確認的實際校內部署成果。"
+        }
+      ],
+      "comparison": {
+        "title": "五大案例架構與關鍵驗收點總表",
+        "headers": ["案例", "任務類型", "核心架構", "核心人工驗收重點"],
+        "rows": [
+          ["案例 A｜像素配色／鑲嵌", "純前端互動教材", "HTML/CSS/JS → GitHub Pages", "跨裝置觸控/鍵盤操作、子路徑資源正常"],
+          ["案例 B｜共評／抽籤／座位", "表單與共評紀錄", "GAS + Google Sheets", "權限設定、併發鎖定、全程虛構資料測試（不宣稱正式部署）"],
+          ["案例 C｜影像技巧教材", "影音與圖像教材", "AI 生成短片＋分類頁發布", "運鏡原理正確性、授權與 AI 標示、手機端實測"],
+          ["案例 D｜螢幕錄影再製", "螢幕錄影再製", "虛構資料→剪輯→SRT＋手冊", "逐幀隱私查核、字幕校對、不猜測研習未知工具"],
+          ["案例 E｜本網站建置維護", "網站策劃與維護", "ChatGPT→Antigravity→Pages→Mobi", "本機驗收後才授權發布、Mobi 提案經 Schema 與人工審核"]
+        ]
+      },
+      "process": {
+        "title": "如何借鏡本案例庫啟動你的下一個專案",
+        "steps": [
+          { "step": "1. 使用下方任務類型篩選器", "detail": "找出與您目前教學或工作需求最相近的 1–2 個案例。" },
+          { "step": "2. 對照部署決策器與安全紅線", "detail": "確認自身需求是否多了登入或即時同步等條件，避免直接套用不合適的架構。" },
+          { "step": "3. 帶入流程組合器微調", "detail": "前往「03 跨工具協作」流程組合器修改步驟與驗收點，匯出專屬專案的 JSON 藍圖。" }
+        ]
+      },
+      "examples": [
+        {
+          "title": "跨頁串聯提示",
+          "detail": "點擊下方各案例卡片可展開完整工作流程、架構選擇理由與安全備註，並可透過深連結分享單一案例（例如 #/cases#case-a）。"
+        }
+      ],
+      "faq": [
+        {
+          "id": "faq-cases-1",
+          "q": "案例 B 的座位與共評系統可以直接拿真實班級名單上去試跑嗎？",
+          "a": "絕對不可。無論是 GAS 測試版或代理開發階段，一律先使用虛構名單（Student A/B、DEMO-001/002）驗證讀寫與權限設定完全無誤，並確認符合學校資安規範後，才由教師本人於受控校內環境評估導入。"
+        },
+        {
+          "id": "faq-cases-2",
+          "q": "案例庫未來如何擴充新案例？",
+          "a": "因本網站已將資料與 UI 分離，只需依照 cases.json 結構或透過 Mobi 遵循 08_UPDATE_SCHEMA.json 提交 category 為 \"cases\" 的更新提案，經人工確認不含個資與未確認宣稱後即可驗證合併。"
+        }
+      ],
+      "sources": [
+        { "title": "本專案內容基準 02_CONTENT.md", "url": "https://docs.github.com/en/pages" },
+        { "title": "Google Apps Script Quotas", "url": "https://developers.google.com/apps-script/guides/services/quotas" }
+      ],
+      "unverifiedNotes": "各案例之實際課堂導入環境、硬體頻寬與外部部署狀態依個別使用者實況而定，本案例庫僅提供標準化工作流程示意。"
+    }
+  }
+}

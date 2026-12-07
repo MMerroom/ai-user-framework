@@ -1,0 +1,174 @@
+{
+  "siteTitle": "AI 使用者地圖",
+  "siteSubtitle": "AI User Framework",
+  "brandExtension": "MerMer room 延伸知識專區",
+  "version": "1.0.0",
+  "lastVerifiedDate": "2026-12-04",
+  "positioning": "面向教師與一般 AI 使用者的長期知識導航網站，涵蓋從需求界定、內容生成、跨工具整合、部署發布、代理執行到持續維護的完整實踐。本網站不是品牌排行榜，亦不評定絕對優劣。",
+  "crossCuttingPrinciples": [
+    {
+      "id": "verification",
+      "title": "來源查證",
+      "en": "Fact & Source Verification",
+      "description": "核對官方文件、查證日期與原始出處，不輕信模型單次生成說法，未知事項明示待查證。"
+    },
+    {
+      "id": "privacy",
+      "title": "個資與隱私保護",
+      "en": "Privacy & Data Minimization",
+      "description": "最小化資料提供，錄影與測試一律優先使用虛構資料，絕不將真實學生個資或私密密鑰放入公開環境。"
+    },
+    {
+      "id": "copyright",
+      "title": "著作權與授權合規",
+      "en": "Copyright & Licensing",
+      "description": "確認輸入素材與輸出成品之授權範圍、商用條款與教學合理使用邊界，清楚標示 AI 輔助生成。"
+    },
+    {
+      "id": "quality",
+      "title": "人工品質判斷",
+      "en": "Human Quality Judgment",
+      "description": "每個階段皆保留人工驗收點，檢查事實正確性、視覺可讀性、教學適配度與操作可用性。"
+    }
+  ],
+  "sixStages": [
+    {
+      "id": "need",
+      "order": 1,
+      "title": "需求界定",
+      "en": "Define",
+      "summary": "釐清教學或工作目標、對象、輸入來源、隱私邊界與預期交付物。",
+      "linkedPages": ["tools", "safety"]
+    },
+    {
+      "id": "generate",
+      "order": 2,
+      "title": "內容生成",
+      "en": "Generate",
+      "summary": "準備素材與提示詞，產出文字、圖像、聲音、影片、簡報或程式碼草稿，並保留可編輯原始檔。",
+      "linkedPages": ["creation", "tutorial"]
+    },
+    {
+      "id": "integrate",
+      "order": 3,
+      "title": "跨工具整合",
+      "en": "Integrate",
+      "summary": "串接研究、策劃、素材與開發工具，明確標記各節點輸入、輸出與人工驗收點。",
+      "linkedPages": ["workflow", "cases"]
+    },
+    {
+      "id": "deploy",
+      "order": 4,
+      "title": "部署與發布",
+      "en": "Deploy",
+      "summary": "區分生成、儲存、部署與發布；依資料持久化、登入、同步需求選擇合適平台。",
+      "linkedPages": ["deployment", "safety"]
+    },
+    {
+      "id": "agent",
+      "order": 5,
+      "title": "代理執行",
+      "en": "Delegate to Agent",
+      "summary": "在授權範圍內撰寫清楚的任務規格與停止條件，由程式或工作代理執行、測試，人類最終驗收。",
+      "linkedPages": ["agent", "workflow"]
+    },
+    {
+      "id": "maintain",
+      "order": 6,
+      "title": "持續維護",
+      "en": "Maintain",
+      "summary": "追蹤工具功能與方案異動，透過待審區與 schema 驗證審核提案，保留版本紀錄與回復路徑。",
+      "linkedPages": ["cases", "safety"]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "tools",
+      "index": "01",
+      "title": "AI 工具地圖",
+      "en": "AI Tool Landscape",
+      "colorToken": "cat-tools",
+      "shortDesc": "通用型與專項型工具盤點、任務適配與無評分客觀比較。",
+      "coreSummary": "能力彼此重疊，應依任務性質、資料來源、輸出格式、權限與成本選擇，不宣稱絕對優劣。",
+      "relations": ["creation", "workflow", "agent"],
+      "hasWidget": { "id": "comparator", "label": "開啟工具比較器" }
+    },
+    {
+      "id": "creation",
+      "index": "02",
+      "title": "內容生成",
+      "en": "Content Creation",
+      "colorToken": "cat-creation",
+      "shortDesc": "七步驟生成循環、原始檔與成品區分及品質查核標準。",
+      "coreSummary": "涵蓋文字、圖像、聲音、影片、簡報、程式與互動教材，強調「需求→素材→提示→生成→檢查→修訂→匯出」。",
+      "relations": ["tools", "tutorial", "cases"],
+      "hasWidget": null
+    },
+    {
+      "id": "workflow",
+      "index": "03",
+      "title": "跨工具協作",
+      "en": "Cross-Tool Workflow",
+      "colorToken": "cat-workflow",
+      "shortDesc": "七階段協作鏈、資料來源權限邊界與人工驗收點設計。",
+      "coreSummary": "不假設跨帳號權限自動共享；明確定義每步驟的輸入、輸出、工具與人工把關點。",
+      "relations": ["tools", "agent", "deployment", "cases"],
+      "hasWidget": { "id": "builder", "label": "開啟流程組合器" }
+    },
+    {
+      "id": "deployment",
+      "index": "04",
+      "title": "部署與發布",
+      "en": "Deployment & Publishing",
+      "colorToken": "cat-deployment",
+      "shortDesc": "前端基礎結構與六大託管平台比較，依需求做架構決策。",
+      "coreSummary": "釐清「生成 ≠ 儲存 ≠ 部署 ≠ 發布」，切勿將私密資料放入公開靜態檔案。",
+      "relations": ["workflow", "safety", "cases"],
+      "hasWidget": { "id": "decider", "label": "開啟部署決策器" }
+    },
+    {
+      "id": "agent",
+      "index": "05",
+      "title": "AI Agent",
+      "en": "AI Agents & Automation",
+      "colorToken": "cat-agent",
+      "shortDesc": "對話式 AI、自主代理與流程自動化之差異與任務規格設計。",
+      "coreSummary": "Agent 在授權環境中規劃、執行、檢查與修正，最終由人類驗收；外部發布與不可逆操作須事先批准。",
+      "relations": ["tools", "workflow", "safety"],
+      "hasWidget": null
+    },
+    {
+      "id": "tutorial",
+      "index": "06",
+      "title": "教學內容再製",
+      "en": "Tutorial Repurposing",
+      "colorToken": "cat-tutorial",
+      "shortDesc": "螢幕錄影轉多格式教材流程與四種去識別化隱私示範。",
+      "coreSummary": "從錄影口述到字幕、游標放大與圖文手冊；強調錄製前即改用虛構資料，並逐幀檢查。",
+      "relations": ["creation", "safety", "cases"],
+      "hasWidget": { "id": "privacy-demo", "label": "開啟隱私處理示範" }
+    },
+    {
+      "id": "safety",
+      "index": "07",
+      "title": "AI 安全素養",
+      "en": "AI Safety & Literacy",
+      "colorToken": "cat-safety",
+      "shortDesc": "最小權限、帳號隔離、API Key 防護、著作權與版本回復。",
+      "coreSummary": "貫穿六階段的底層守則：任何高風險、外部公開或不可逆動作均需明確人工批准。",
+      "relations": ["deployment", "agent", "tutorial"],
+      "hasWidget": null
+    },
+    {
+      "id": "cases",
+      "index": "08",
+      "title": "實踐案例庫",
+      "en": "Practice Case Library",
+      "colorToken": "cat-cases",
+      "shortDesc": "五大教學與網站實作案例工作流示意，可依任務類型篩選。",
+      "coreSummary": "呈現從純前端教材、共評表單、影片教材、錄影再製到本網站建置的完整脈絡，不臆測實際上線狀態。",
+      "relations": ["creation", "workflow", "deployment", "tutorial"],
+      "hasWidget": { "id": "case-filter", "label": "依任務類型篩選案例" }
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "verifiedDate": "2026-12-04",
+  "disclaimer": "各工具功能、方案名稱與點數規則隨官方調整而異動；本資料不設星等或主觀排名，未經官方文件確認之項目均明確標記「待查證」。",
+  "categories": [
+    { "id": "all", "label": "全部工具" },
+    { "id": "general", "label": "通用型 AI" },
+    { "id": "image", "label": "圖像生成" },
+    { "id": "video", "label": "影片生成" },
+    { "id": "slides", "label": "簡報設計" },
+    { "id": "audio", "label": "語音與音樂" },
+    { "id": "prototype", "label": "互動原型" },
+    { "id": "coding-agent", "label": "程式與工作代理" },
+    { "id": "tutorial", "label": "教學錄影與剪輯" },
+    { "id": "automation", "label": "流程自動化" }
+  ],
+  "tools": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "general",
+      "categoryLabel": "通用型 AI",
+      "summary": "通用對話、課程設計、推理分析、圖像生成與多工具整合平台。",
+      "tasks": "需求釐清、教學設計、長短文撰寫、資料分析、圖像生成、研究整理",
+      "inputs": "文字、圖片、文件（PDF/試算表等）、語音",
+      "outputs": "文字、結構化資料、程式碼、圖像、簡報或檔案下載",
+      "environment": "網頁版、桌面應用程式（Windows/macOS）、行動端（iOS/Android）",
+      "permissions": "個人免費/付費帳號需檢視資料訓練開關；Business/Enterprise/Edu 官方文件明示預設不以工作區資料訓練模型。",
+      "planAndLimits": "提供 Free、Go（區域性）、Plus、Pro 多級個人方案，以及 Business（Standard/Premium Seat）、Enterprise/Edu 團隊方案；各級距在進階模型、深度研究與用量配額不同。",
+      "limitations": "高用量時受滾動時間窗配額限制；公開分享連結前須確認不含敏感內容。",
+      "unverifiedNotes": "各區域 Go 方案適用地區與最新台灣教育機構大量授權條件待依官方區域公告確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "OpenAI Pricing", "url": "https://openai.com/pricing", "published_date": null },
+        { "title": "OpenAI Help Center", "url": "https://help.openai.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "general",
+      "categoryLabel": "通用型 AI",
+      "summary": "深度整合 Google Workspace 生態與多模態理解的通用 AI 助理。",
+      "tasks": "文件草擬、多模態理解（文字/影像/影音）、與 Google Docs/Slides/Drive 協作",
+      "inputs": "文字、圖片、音訊、影片、Google Drive 檔案、Gemini Notebook 筆記本",
+      "outputs": "文字、程式碼、匯出至 Google Docs / Slides / Colab",
+      "environment": "網頁版、行動端、Google Workspace 側欄整合",
+      "permissions": "個人帳號與 Google Workspace 教育/企業帳號權限分離；Workspace 機構版由管理員控管功能開關與資料治理。",
+      "planAndLimits": "提供免費版及 Google AI Plus / Pro / Ultra 與 Google Workspace / Enterprise 附加方案；高階方案具較高上下文視窗與頻率配額。",
+      "limitations": "與 Google 生態整合依賴同一帳號權限，跨帳號檔案不會自動共享。",
+      "unverifiedNotes": "特定學校 Google Workspace for Education 網域是否預設開啟 Gemini 擴充功能，須由校內管理員確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Gemini 官方支援說明", "url": "https://support.google.com/gemini/", "published_date": null }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "general",
+      "categoryLabel": "通用型 AI",
+      "summary": "擅長長文閱讀整理、細膩結構化寫作、程式開發與互動原型生成。",
+      "tasks": "長文分析、規格撰寫、程式編寫與重構、互動教學元件原型",
+      "inputs": "文字、長篇文件、PDF、圖片、程式碼檔案",
+      "outputs": "文字、Markdown、程式碼、Artifacts 互動元件",
+      "environment": "網頁版、桌面應用程式（Windows/macOS）、行動端",
+      "permissions": "個人與 Team/Enterprise 方案具不同資料保留與管理政策；共享 Artifacts 預設為私有，須主動開啟連結。",
+      "planAndLimits": "提供 Free、Pro、Max、Ultra、Team 與 Enterprise 方案，以及 API 依 Token 計費；付費訂閱共用 5 小時滾動與每週用量池。",
+      "limitations": "長對話或多輪複雜程式碼互動較易觸及滾動配額上限。",
+      "unverifiedNotes": "繁體中文教育機構專屬授權條件待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Anthropic Claude Pricing", "url": "https://www.anthropic.com/pricing", "published_date": null },
+        { "title": "Anthropic Support", "url": "https://support.anthropic.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "notebooklm",
+      "name": "Gemini Notebook（原 NotebookLM）",
+      "category": "general",
+      "categoryLabel": "通用型 AI",
+      "summary": "以「忠於指定來源（Source-Grounded）」為核心的知識整理與學習研究工作區。",
+      "tasks": "指定文獻研讀、附引言問答、語音摘要（Podcast）、心智圖、學習卡與測驗題生成",
+      "inputs": "PDF、Google Docs、網頁連結、文字與簡報素材（單一來源最高 50 萬字或 200 MB）",
+      "outputs": "附段落引言的摘要與問答、語音摘要、學習輔助教材；可於 Gemini 對話中引用",
+      "environment": "網頁版（並支援部分教育平臺如 Canvas LMS 透過 LTI 整合）",
+      "permissions": "依 Google 帳號存取；機構與學校方案官方明示資料不用于訓練公開模型。",
+      "planAndLimits": "免費版即具基礎額度；搭配 Google AI Plus / Pro / Ultra 或 Workspace 方案可提高來源上限與進階功能。",
+      "limitations": "回答品質高度仰賴所提供來源之正確性；匯出語音或摘要仍須人工複查事實。",
+      "unverifiedNotes": "中文介面全面更名顯示時程與各校 LTI 整合開通狀態待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "NotebookLM / Gemini Notebook", "url": "https://notebooklm.google/", "published_date": null },
+        { "title": "Google Support - NotebookLM", "url": "https://support.google.com/notebooklm/", "published_date": null }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "category": "general",
+      "categoryLabel": "通用型 AI",
+      "summary": "結合即時網路檢索與內嵌來源引言的 AI 搜尋與研究探索工具。",
+      "tasks": "快速主題探索、背景資料檢索、多來源交叉比對、深度研究報告",
+      "inputs": "自然語言提問、上傳檔案（付費方案額度較高）",
+      "outputs": "附可點擊來源連結的摘要回答與研究報告",
+      "environment": "網頁版、桌面與行動端、開發者 Sonar API",
+      "permissions": "Enterprise Pro/Max 提供零資料訓練保留與團隊管理控制；個人帳號須自行檢查資料設定。",
+      "planAndLimits": "提供 Free（每日進階搜尋次數有限）、Pro、Max 及 Enterprise 方案；API 另依 Token/搜尋計費。",
+      "limitations": "引用網頁可能包含二手部落格或過時資訊，關鍵規範與方案務必點回原始官方文件查證。",
+      "unverifiedNotes": "深度研究與代理功能（Computer）各方案每月點數細則隨版本調整，待依帳單頁確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Perplexity Documentation", "url": "https://docs.perplexity.ai/", "published_date": null }
+      ]
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "image",
+      "categoryLabel": "圖像生成",
+      "summary": "風格表現細緻的生成式圖像與視覺探索工具。",
+      "tasks": "教學情境插圖、視覺風格參考、海報與植物/自然觀察示意圖草稿",
+      "inputs": "文字提示詞、參考圖像、風格參數",
+      "outputs": "點陣圖像（PNG/JPG 等）與延伸短片段",
+      "environment": "網頁版與 Discord 介面",
+      "permissions": "Basic 與 Standard 方案之生成作品預設會出現在公開社群流；需 Pro 以上方案始具備 Stealth Mode（隱私模式）。",
+      "planAndLimits": "無常駐免費方案；提供 Basic、Standard、Pro、Mega 訂閱制，依 Fast GPU 時數與是否含 Relax 模式區分。",
+      "limitations": "不適合精確文字排版或需要向量可編輯原始檔之教材圖表；須留意公開社群可見性。",
+      "unverifiedNotes": "影片功能最新點數消耗與商用營收門檻細則請依官方最新條款確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Midjourney Documentation", "url": "https://docs.midjourney.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "firefly",
+      "name": "Adobe Firefly",
+      "category": "image",
+      "categoryLabel": "圖像生成",
+      "summary": "Adobe 推出並深度整合至 Creative Cloud 的生成式圖像、設計與影音引擎。",
+      "tasks": "教材配圖生成、Photoshop 局部填色與修圖、向量與設計素材發想",
+      "inputs": "文字提示詞、參考構圖、既有設計檔案",
+      "outputs": "圖像、向量、設計稿（可於 Photoshop/Illustrator 繼續編輯）",
+      "environment": "網頁版與 Adobe Creative Cloud 桌面應用程式",
+      "permissions": "與 Adobe 帳號及 Creative Cloud 授權綁定；適合重視後續在專業編修軟體調整原始檔的工作流。",
+      "planAndLimits": "採生成點數（Generative Credits）制度，含免費體驗額度及 Standard / Pro / Pro Plus / Premium 或 Creative Cloud 內含點數；高畫質影片與第三方模型消耗較多點數。",
+      "limitations": "部分進階生成功能與第三方合作模型需額外消耗點數，免費額度有限。",
+      "unverifiedNotes": "校園大量授權版本所含每月生成點數配額須向校方資訊單位確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Adobe Firefly Help & Support", "url": "https://helpx.adobe.com/firefly.html", "published_date": null }
+      ]
+    },
+    {
+      "id": "flow",
+      "name": "Google Flow",
+      "category": "video",
+      "categoryLabel": "影片生成",
+      "summary": "Google 整合 Veo、Imagen 等模型的 AI 影音創作與分鏡工作區（labs.google/fx）。",
+      "tasks": "教學概念短片生成、分鏡腳本視覺化、文字/圖片轉影片與音效草稿",
+      "inputs": "文字腳本、關鍵影格圖像、分鏡描述",
+      "outputs": "AI 生成影片、分鏡序列、放大圖像",
+      "environment": "網頁版（Google Labs）",
+      "permissions": "需登入 Google 帳號；部分地區或管理型教育帳號可能尚未開放 Labs 實驗服務。",
+      "planAndLimits": "採每月點數制（Credits），依免費試用或 Google AI Plus / Pro / Ultra 方案配發不同點數，高品質 Veo 模式消耗較高。",
+      "limitations": "長影片一致性與精確教學步驟示範仍有限，較適合情境導引或視覺示意短片。",
+      "unverifiedNotes": "台灣地區所有教育帳號之存取權限與浮水印規範待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Google Labs FX / Flow", "url": "https://labs.google/fx", "published_date": null }
+      ]
+    },
+    {
+      "id": "runway",
+      "name": "Runway",
+      "category": "video",
+      "categoryLabel": "影片生成",
+      "summary": "面向影音創作的 AI 影片生成、風格轉換與後製工具套件。",
+      "tasks": "拍攝運鏡示範片段、文字/圖片轉影片、背景處理與視覺特效",
+      "inputs": "文字提示詞、參考圖、既有影片素材",
+      "outputs": "MP4 等格式影片（付費方案支援無浮水印與 4K 放大）",
+      "environment": "網頁版（並提供開發者 API）",
+      "permissions": "需註冊 Runway 帳號；團隊方案支援共享工作區。",
+      "planAndLimits": "免費方案提供一次性 125 點（不續補、含浮水印）；付費分 Standard / Pro / Max / Team 等級依每月點數計費。",
+      "limitations": "免費點數用罄即無法生成；高畫質與長秒數消耗點數快速。",
+      "unverifiedNotes": "各模型每秒確切點數消耗依官方即時費率表為準。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Runway Help Center", "url": "https://help.runwayml.com/", "published_date": null },
+        { "title": "Runway Developer Docs", "url": "https://docs.dev.runwayml.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "category": "video",
+      "categoryLabel": "影片生成",
+      "summary": "提供文字轉影片、圖片轉影片與對嘴等功能的 AI 影像生成平台。",
+      "tasks": "動態演示短片、靜態教材插圖轉動態鏡頭",
+      "inputs": "文字提示詞、靜態參考圖",
+      "outputs": "短秒數生成影片（MP4）",
+      "environment": "網頁版與 API 平台",
+      "permissions": "須檢視帳號服務條款與資料跨境傳輸政策，避免上傳含真實師生肖像素材。",
+      "planAndLimits": "免費方案提供基礎登入點數；付費分 Standard / Pro / Premier / Ultra+ 等級距，API 另行預付計費。",
+      "limitations": "尖峰時段免費佇列等待時間較長；不同地區版本條款可能略有差異。",
+      "unverifiedNotes": "國際版與地區版之授權條款細節與浮水印規則待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Kling AI Official", "url": "https://klingai.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "category": "slides",
+      "categoryLabel": "簡報設計",
+      "summary": "以卡片式結構快速將大綱轉為簡報、文件與單頁展示的 AI 簡報工具。",
+      "tasks": "課程簡報初稿、研習大綱視覺化、快速生成結構化講義",
+      "inputs": "主題提示、既有文字大綱或匯入文件",
+      "outputs": "線上互動卡片簡報、匯出 PowerPoint (.pptx) / PDF / Google Slides",
+      "environment": "網頁版（亦支援透過 API 與自動化工具串接）",
+      "permissions": "線上連結分享前需確認存取設定（公開或僅限受邀者）。",
+      "planAndLimits": "免費版提供一次性 400 AI 點數（不自動補發、含品牌標示、單次約 10 張卡片）；Plus / Pro / Ultra / Team 按月配點，未使用點數可結轉最高 2 倍。",
+      "limitations": "匯出成 PPTX 後微調版面仍需人工檢查字體與跑版問題。",
+      "unverifiedNotes": "繁體中文特定字型匯出至 PowerPoint 之相容性需實機確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Gamma Pricing & Plans", "url": "https://gamma.app/pricing", "published_date": null },
+        { "title": "Gamma Help Center", "url": "https://help.gamma.app/", "published_date": null }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "slides",
+      "categoryLabel": "簡報設計",
+      "summary": "具備龐大範本庫、多人協作與內建 AI 輔助（Magic 工具）的視覺設計平台。",
+      "tasks": "簡報、學習單、資訊圖表、社群與課程視覺海報、簡易影片剪輯",
+      "inputs": "文字、範本、上傳圖片與音訊素材",
+      "outputs": "PNG/JPG、PDF、PPTX、MP4、線上檢視連結",
+      "environment": "網頁版、桌面應用程式（Windows/macOS）、行動端",
+      "permissions": "支援團隊資料夾與範本鎖定；教師可另行申請核驗 Canva for Education 資格。",
+      "planAndLimits": "提供 Free（5GB 空間）、Pro、Teams/Business、Enterprise；進階去背、品牌套件與部分 AI 工具需付費或教育認證方案。",
+      "limitations": "內建素材授權須區分免費與 Pro 元素，避免混用導致下載受限或授權疑慮。",
+      "unverifiedNotes": "台灣中小學/大專教師最新 Canva for Education 審核文件要求待依官方教育頁確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Canva Help Center", "url": "https://www.canva.com/help/", "published_date": null },
+        { "title": "Canva Pricing", "url": "https://www.canva.com/pricing/", "published_date": null }
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "audio",
+      "categoryLabel": "語音與音樂",
+      "summary": "高品質 AI 語音合成（TTS）、多語翻譯配音與音效生成平台。",
+      "tasks": "教學影片旁白配音、多語教材音檔、去識別化語音重錄、情境音效",
+      "inputs": "文字稿、參考音訊（聲音複製須獲明確授權）、影片音軌",
+      "outputs": "MP3 / WAV / PCM 音檔、配音後影片",
+      "environment": "網頁版、開發者 API（Python / JS SDK）",
+      "permissions": "嚴禁未經本人書面同意複製他人（特別是學生或同事）聲音；免費版僅限非商業用途。",
+      "planAndLimits": "採字元/點數池制度：Free（10,000 點/月、非商用），Starter / Creator / Pro / Scale / Business 依點數與商業授權分級。",
+      "limitations": "繁體中文專有名詞或多音字偶有讀音誤差，必須逐句試聽修正。",
+      "unverifiedNotes": "台灣國語口音模型之最新自然度表現建議先用免費額度實測。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "ElevenLabs Documentation", "url": "https://elevenlabs.io/docs", "published_date": null },
+        { "title": "ElevenLabs Pricing", "url": "https://elevenlabs.io/pricing", "published_date": null }
+      ]
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "audio",
+      "categoryLabel": "語音與音樂",
+      "summary": "可依文字描述與歌詞快速生成完整人聲與伴奏歌曲的 AI 音樂平台。",
+      "tasks": "課程導入背景配樂、記憶口訣歌曲、影音教材無版權疑慮試聽草稿",
+      "inputs": "風格描述、自訂歌詞或純音樂（Instrumental）指示",
+      "outputs": "音訊檔（MP3/WAV 依方案）與分軌（高階方案）",
+      "environment": "網頁版與行動端",
+      "permissions": "免費版生成作品歸屬與商用限制嚴格（限個人非商用）；須 Pro/Premier 付費期間生成始具官方條款界定之商用權利。",
+      "planAndLimits": "Free 每日 50 點（限個人非商用）；Pro（2,500 點/月）與 Premier（10,000 點/月，含分軌等進階功能）。",
+      "limitations": "AI 生成音樂之著作權認定各國法制仍在演變，公開發布教材宜標示 AI 生成並保留授權紀錄。",
+      "unverifiedNotes": "各國著作權局對純 AI 生成音樂之登記認定標準待依所在地法規查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Suno Help Center", "url": "https://help.suno.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "category": "audio",
+      "categoryLabel": "語音與音樂",
+      "summary": "強調段落編排與延伸控制能力的 AI 音樂創作平台。",
+      "tasks": "背景配樂、風格範例示範、段落化音樂草稿製作",
+      "inputs": "文字風格提示、歌詞、音訊延伸區段",
+      "outputs": "音訊檔（MP3/WAV/分軌依方案）",
+      "environment": "網頁版",
+      "permissions": "須遵守官方內容規範與方案授權條款，避免模仿特定在世藝人聲線。",
+      "planAndLimits": "Free（每日 10 點、每月上限 100 點）；Standard（2,400 點/月）與 Pro（6,000 點/月）。",
+      "limitations": "免費額度較緊，連續微調與段落重算容易消耗點數。",
+      "unverifiedNotes": "免費版於非營利課堂公開播放之標示規範待依最新服務條款確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Udio Support", "url": "https://support.udio.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "claude-artifacts",
+      "name": "Claude Artifacts",
+      "category": "prototype",
+      "categoryLabel": "互動原型",
+      "summary": "內建於 Claude 側欄的獨立互動檢視與原型生成工作區。",
+      "tasks": "快速建立單頁互動教學元件、圖表、試算演示、SVG 圖解與表單原型",
+      "inputs": "對話需求描述、參考規格或資料範例",
+      "outputs": "可即時預覽與修改的 HTML/React/SVG/文件元件，可透過連結分享或另存程式碼",
+      "environment": "Claude 網頁版與桌面應用程式（支援安裝為獨立桌面小工具 Beta）",
+      "permissions": "預設私有；透過公開連結分享時，若含呼叫 Claude 互動能力，使用額度計入檢視者自身帳號。",
+      "planAndLimits": "Free 支援基礎與文件/簡報/設計範本；Pro 以上解鎖試算表、白板與資料儀表板等進階範本。",
+      "limitations": "適合快速驗證概念與教學演示；若需自訂網域、多檔架構與版本控制，應匯出至獨立專案部署（如 GitHub Pages）。",
+      "unverifiedNotes": "跨平台匯出完整原始碼之套件依賴相容性須於本機實測。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Anthropic Claude Support", "url": "https://support.anthropic.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "gemini-canvas",
+      "name": "Gemini Canvas",
+      "category": "prototype",
+      "categoryLabel": "互動原型",
+      "summary": "Gemini 內建的並排互動畫布，支援即時編輯文件、簡報、測驗與網頁小應用。",
+      "tasks": "教材草擬、互動網頁原型預覽、一鍵轉換為簡報/測驗/資訊圖表",
+      "inputs": "對話提示、上傳參考資料或既有程式碼片段",
+      "outputs": "即時可互動的網頁預覽、文件（可匯出 Google Docs）、簡報（Slides/PDF）、程式（Colab）",
+      "environment": "Gemini 網頁版與支援之應用程式",
+      "permissions": "企業/教育版須由管理員啟用 Canvas 開關；分享前須確認檢視權限。",
+      "planAndLimits": "已登入之免費與付費 Gemini 用戶皆可使用，共用當前帳戶之模型額度。",
+      "limitations": "適合作為單檔原型或課堂快速示範，長期維護與多檔版本管理仍建議轉移至 Git 專案。",
+      "unverifiedNotes": "外部非 Google 帳號檢視公開 Canvas 連結之互動權限限制待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Google Gemini Help", "url": "https://support.google.com/gemini/", "published_date": null }
+      ]
+    },
+    {
+      "id": "codex",
+      "name": "OpenAI Codex",
+      "category": "coding-agent",
+      "categoryLabel": "程式與工作代理",
+      "summary": "OpenAI 提供的軟體工程代理環境，可理解程式碼庫、修改檔案、執行測試與提出變更。",
+      "tasks": "功能開發、自動化測試撰寫、錯誤排查、跨檔案重構",
+      "inputs": "任務規格、程式碼庫（GitHub / 本機工作區）、測試指令",
+      "outputs": "程式碼修改、測試結果、變更差異（Diff / PR）",
+      "environment": "雲端沙盒與本機代理整合（透過 ChatGPT / CLI / IDE 擴充）",
+      "permissions": "需明確授權存取的專案目錄或 GitHub repo；不可逆操作與合併須人工審核。",
+      "planAndLimits": "整合於 ChatGPT 訂閱方案（Free 具入門額度，Plus/Pro/Business 具較高或無 5 小時硬上限配額），亦可使用 API Key 依 Token 計費。",
+      "limitations": "未提供清楚測試與停止條件時，代理可能產生過度修改或偏離需求。",
+      "unverifiedNotes": "各訂閱層級最新背景模型配額數值請依 OpenAI Help Center 費率卡為準。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "OpenAI API & Codex Docs", "url": "https://platform.openai.com/docs", "published_date": null },
+        { "title": "OpenAI Help Center", "url": "https://help.openai.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "category": "coding-agent",
+      "categoryLabel": "程式與工作代理",
+      "summary": "以 AI Agent 為核心的開發工作台與 IDE，支援自主規劃、檔案編修、終端機執行與瀏覽器實測。",
+      "tasks": "完整網站與應用程式開發、自動化驗證、本機預覽與跨視窗尺寸測試、依規格維護資料檔",
+      "inputs": "本機工作區資料夾、規格文件、驗收清單、資料 Schema",
+      "outputs": "完整專案檔案、測試報告、截圖證據與可部署靜態/應用專案",
+      "environment": "本機桌面 IDE / CLI / SDK（結合內建瀏覽器代理與沙盒控制）",
+      "permissions": "依使用者開啟之工作區範圍運作；登入、付費、公開發布、刪除或工作區外異動須經人工確認。",
+      "planAndLimits": "提供免費基礎方案及搭配 Google AI 訂閱（如 Google AI Pro）之進階配額。",
+      "limitations": "高度依賴清楚的規格檔與驗收條件；開發完成後仍須由人類檢視畫面與報告後再授權公開部署。",
+      "unverifiedNotes": "企業/校園大量管理與離線模式支援細節待依官方文件確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Google Antigravity Official", "url": "https://antigravity.google/", "published_date": null }
+      ]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "coding-agent",
+      "categoryLabel": "程式與工作代理",
+      "summary": "Anthropic 推出的終端機自主程式開發代理，直接於專案環境中讀寫程式碼與執行命令。",
+      "tasks": "專案架構修改、命令列自動化除錯、Git 工作流協作、測試修復循環",
+      "inputs": "本機程式碼庫、終端機提示、CLAUDE.md 規範檔",
+      "outputs": "程式碼變更、測試執行結果、Git 提交草稿",
+      "environment": "本機終端機（CLI）與整合開發環境",
+      "permissions": "具備本機檔案與指令執行權限，執行外部指令或寫入操作前可配置權限確認機制。",
+      "planAndLimits": "未單獨收費，包含於 Claude Pro / Max / Ultra / Team / Enterprise 訂閱（不含 Free），或透過 ANTHROPIC_API_KEY 依 Token 計費。",
+      "limitations": "在大型程式碼庫頻繁掃描時 Token 與配額消耗較快，建議搭配精準檔案範圍指令。",
+      "unverifiedNotes": "Windows 原生 Shell 與 WSL 環境之最新相容功能差異待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Anthropic Docs", "url": "https://docs.anthropic.com/", "published_date": null },
+        { "title": "Anthropic Pricing", "url": "https://www.anthropic.com/pricing", "published_date": null }
+      ]
+    },
+    {
+      "id": "chatgpt-work",
+      "name": "ChatGPT Work",
+      "category": "coding-agent",
+      "categoryLabel": "程式與工作代理",
+      "summary": "OpenAI 面向組織與多步驟知識任務的綜合工作代理模式，結合研究、資料分析與工作流程執行。",
+      "tasks": "跨文件知識統整、多步驟資料分析與報表製作、委派式重複知識工作",
+      "inputs": "工作區連接文件、試算表、組織知識庫、多模態檔案",
+      "outputs": "結構化報告、分析圖表、可重複執行之任務產出",
+      "environment": "網頁版、桌面與行動應用程式（受工作區 RBAC 權限管理）",
+      "permissions": "企業/商務版提供 RBAC、SSO、SCIM 與零資料訓練保證；管理員可管控連線器權限。",
+      "planAndLimits": "包含於 ChatGPT Business（Standard/Premium Seat）與 Enterprise/Edu 等組織方案，Pro 等高階個人方案亦具相關代理功能。",
+      "limitations": "企業連接器與權限設定需管理員配合，不適合未經核准即接入敏感校務資料庫。",
+      "unverifiedNotes": "各教育網域授權方案中 Work 模式開啟細節待依校方合約確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "OpenAI Help Center", "url": "https://help.openai.com/", "published_date": null },
+        { "title": "OpenAI Pricing", "url": "https://openai.com/pricing", "published_date": null }
+      ]
+    },
+    {
+      "id": "guidde",
+      "name": "Guidde",
+      "category": "tutorial",
+      "categoryLabel": "教學錄影與剪輯",
+      "summary": "主打將操作流程自動轉為「步驟式教學影片與圖文手冊」的數位引導工具。",
+      "tasks": "軟體操作 SOP、系統步驟教學短片、自動擷取點擊畫面與文字說明",
+      "inputs": "瀏覽器操作錄製（Chrome/Edge/Firefox 擴充功能）或桌面應用程式擷取",
+      "outputs": "附步驟標示與 AI 語音旁白的教學影片、可嵌入網頁的圖文步驟文件",
+      "environment": "瀏覽器擴充功能與桌面 companion 應用程式",
+      "permissions": "錄製畫面會上傳雲端處理，務必先切換至虛構測試帳號與虛構資料。",
+      "planAndLimits": "Free 方案上限 25 支教學指南；Pro / Business / Enterprise 依創作者席次計費，高階版含品牌客製與自動多語化。",
+      "limitations": "偏向介面點擊步驟說明，不適合複雜多軌影音敘事剪輯。",
+      "unverifiedNotes": "繁體中文自動產生步驟文案之準確度與免費版匯出格式限制待實測確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Guidde Help Center", "url": "https://help.guidde.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "category": "tutorial",
+      "categoryLabel": "教學錄影與剪輯",
+      "summary": "以「編輯逐字稿即剪輯影片/音訊」為特色的教學影音與 Podcast 製作工具。",
+      "tasks": "口述錄影去贅字與停頓剪輯、字幕校正、音質優化、錄影畫面重整",
+      "inputs": "螢幕錄影檔、麥克風口述音軌、外部影片素材",
+      "outputs": "剪輯後 MP4 影片、SRT/VTT 字幕檔、文字逐字稿",
+      "environment": "Windows 與 macOS 桌面應用程式，以及桌面瀏覽器網頁版（官方未正式支援行動裝置與 Chromebook 完整編輯）",
+      "permissions": "素材會同步至雲端專案進行轉錄，禁止上傳含真實學生個資之原始錄影。",
+      "planAndLimits": "提供 Free（媒體分鐘數有限）、Hobbyist / Creator / Business / Enterprise 訂閱方案。",
+      "limitations": "繁體中文口語專有名詞轉錄後仍需人工校字；Chromebook 不適用完整編輯器。",
+      "unverifiedNotes": "最新中文填詞移除（Filler Word Removal）準確度待實測確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Descript Help Center", "url": "https://help.descript.com/", "published_date": null }
+      ]
+    },
+    {
+      "id": "screen-studio",
+      "name": "Screen Studio",
+      "category": "tutorial",
+      "categoryLabel": "教學錄影與剪輯",
+      "summary": "專精於高質感螢幕錄影呈現的工具，自動平滑放大游標操作與背景美化。",
+      "tasks": "軟體介面示範錄影、自動游標跟隨放大、快速產出清晰教學操作影片",
+      "inputs": "macOS 螢幕畫面、視窗擷取、系統/麥克風音訊與鏡頭畫面",
+      "outputs": "高畫質 MP4 / GIF 示範影片（含自動縮放與美化背景）",
+      "environment": "僅支援 macOS（官方建議 macOS 13.1 Ventura 以上；無 Windows 版本）",
+      "permissions": "主要於本機錄製與算繪，相較純雲端工具更能減少原始檔上傳風險，仍須事前確保畫面僅含虛構資料。",
+      "planAndLimits": "訂閱制（如 Personal / Pro 方案，提供學生與教育工作者折扣）；匯出影片檔案需具備有效訂閱。",
+      "limitations": "最大限制為僅支援 macOS，Windows 與 Chromebook 教師無法使用；不包含完整逐字稿剪輯。",
+      "unverifiedNotes": "跨裝置授權席次上限與教育折扣最新審核方式待依官網指南確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Screen Studio Guide", "url": "https://screen.studio/guide", "published_date": null }
+      ]
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "category": "tutorial",
+      "categoryLabel": "教學錄影與剪輯",
+      "summary": "跨平台通用型剪輯工具，提供時間軸剪輯、自動字幕與多裝置雲端協作。",
+      "tasks": "螢幕錄影後製、自動上字幕、重點標註與遮蔽馬賽克、短影片與教學片匯出",
+      "inputs": "各類影片、錄影檔、圖片與音訊素材",
+      "outputs": "MP4 影片、字幕檔（視版本與方案而定）",
+      "environment": "Windows、macOS、iOS、Android 與網頁版",
+      "permissions": "使用雲端空間或 AI 字幕功能時素材將經雲端處理；須審慎評估學校資安規範與帳號資料條款。",
+      "planAndLimits": "提供 Free 基本功能、CapCut Pro（含 100GB 雲端與進階 AI 工具，最多 5 裝置登入）及 Teams 方案。",
+      "limitations": "部分原本免費之自動字幕或特效常調整為 Pro 專屬；遮蔽動態畫面時須逐幀檢查避免漏遮。",
+      "unverifiedNotes": "各區域免費版自動字幕匯出次數與 SRT 匯出權限常有變動，待實測確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "CapCut Help Center", "url": "https://www.capcut.com/help", "published_date": null }
+      ]
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "category": "automation",
+      "categoryLabel": "流程自動化",
+      "summary": "節點式開源流程自動化平台，支援自架與雲端託管，並提供 AI Agent 與 API 串接節點。",
+      "tasks": "固定規則資料同步、定時抓取通知、結合 LLM 節點建立可控自動化管線",
+      "inputs": "Webhook、排程觸發、表單/資料庫/API 事件",
+      "outputs": "跨服務寫入、通知、檔案更新、資料轉換",
+      "environment": "自架伺服器（Docker/Node）或 n8n Cloud 雲端服務",
+      "permissions": "自架模式可將資料與密鑰保留於自有主機，適合重視資料控制權之團隊；仍須妥善保管環境變數與憑證。",
+      "planAndLimits": "自架核心開源版無執行次數上限（自負主機費）；Cloud 託管版依執行次數（Executions）月費計價。",
+      "limitations": "本質仍以預先設計之流程節點為主，與開放環境自主規劃的程式 Agent 不完全等同；自架需維運能力。",
+      "unverifiedNotes": "自架免費社群版與企業授權在 SSO/權限管理上之功能差異待查證。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "n8n Official Documentation", "url": "https://docs.n8n.io/", "published_date": null }
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "category": "automation",
+      "categoryLabel": "流程自動化",
+      "summary": "以視覺化拖放畫布設計條件分支與多模組串接的雲端流程自動化平台。",
+      "tasks": "表單回覆轉存、多步驟通知派發、透過模組串接 AI API 與雲端文件",
+      "inputs": "各類 SaaS 應用觸發事件、Webhook、排程",
+      "outputs": "自動執行目標應用動作（寫入試算表、寄信、建立檔案等）",
+      "environment": "純雲端網頁平台",
+      "permissions": "需授權第三方服務 OAuth 或 API Key 予 Make 平台，應遵守最小權限原則。",
+      "planAndLimits": "Free 每月 1,000 點（Credits/Operations）；Core / Pro / Teams / Enterprise 按月用量計費。",
+      "limitations": "複雜迴圈容易快速消耗點數；屬於規則驅動自動化，錯誤恢復需人工預先設計分支。",
+      "unverifiedNotes": "Make AI Agent 與 MCP 整合模組之點數扣抵倍率待依最新官方計費文件確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Make Help Center", "url": "https://www.make.com/en/help", "published_date": null }
+      ]
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "category": "automation",
+      "categoryLabel": "流程自動化",
+      "summary": "整合生態最龐大、以線性步驟（Trigger → Action）降低上手門檻的雲端自動化工具。",
+      "tasks": "快速連接 Google 表單、信箱、筆記與行事曆等日常行政與教學自動化",
+      "inputs": "超過 7,000 個以上連線服務的觸發事件",
+      "outputs": "對應服務的自動化執行動作與條件路徑（Paths）",
+      "environment": "純雲端網頁平台",
+      "permissions": "須妥善管理已連結之雲端帳號權限，避免以管理員帳號授權過大範圍。",
+      "planAndLimits": "Free 每月 100 任務（Tasks）；付費方案依每月任務數與進階步驟（如多步驟 Zap、Webhooks）計費。",
+      "limitations": "免費額度低，高頻工作流成本攀升較快；與自主除錯之 AI Agent 定位不同。",
+      "unverifiedNotes": "教育或非營利組織折扣比例待依官方申請頁面確認。",
+      "verifiedDate": "2026-12-04",
+      "sources": [
+        { "title": "Zapier Help & Documentation", "url": "https://zapier.com/help", "published_date": null }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "disclaimer": "以下案例皆為「工作流程示意」，旨在呈現不同任務類型在工具選擇、部署架構與人工驗收上的實務脈絡；不臆測亦不宣稱各案例於外部環境的實際正式上線狀態。",
+  "filters": [
+    { "id": "all", "label": "全部案例（5）" },
+    { "id": "frontend-interactive", "label": "純前端互動教材" },
+    { "id": "form-data", "label": "表單與共評紀錄" },
+    { "id": "media-creation", "label": "影音與圖像教材" },
+    { "id": "tutorial-repurpose", "label": "螢幕錄影再製" },
+    { "id": "site-workflow", "label": "網站策劃與維護" }
+  ],
+  "cases": [
+    {
+      "id": "case-a",
+      "code": "案例 A",
+      "title": "像素配色／鑲嵌互動教材",
+      "en": "Pixel Color & Mosaic Interactive Tool",
+      "taskTypes": ["frontend-interactive"],
+      "taskLabels": ["純前端互動教材"],
+      "summary": "讓學生在瀏覽器中直接點選網格、配色並觀察色彩對比與鑲嵌規律的輕量互動教材。",
+      "architecture": "純前端（HTML / CSS / JavaScript）→ GitHub Pages 公開靜態託管",
+      "whyThisChoice": "無需帳號登入、無需伺服器資料庫儲存全班成績，單純以瀏覽器操作與本機暫存即可滿足課堂練習需求，零伺服器費用且載入迅速。",
+      "workflow": [
+        { "stage": "需求與策劃", "detail": "訂定色彩教學目標、網格大小、色票與鍵盤/觸控互動規格。" },
+        { "stage": "原型與開發", "detail": "以互動原型確認配色手感，再整理為獨立靜態網頁專案。" },
+        { "stage": "測試與發布", "detail": "於桌面、平板與 Chromebook 實測點擊與縮放，部署至 GitHub Pages。" }
+      ],
+      "humanCheckpoints": [
+        "檢查色彩對比度與操作按鈕在平板/小螢幕上不重疊。",
+        "確認所有圖片或資源使用相對路徑，GitHub Pages 子路徑載入正常。"
+      ],
+      "safetyNotes": "純公開靜態頁面，不收集任何學生個資，無須第三方追蹤碼。",
+      "statusNote": "工作流程示意；實際課堂採用與外部部署連結依個別教師環境而定。"
+    },
+    {
+      "id": "case-b",
+      "code": "案例 B",
+      "title": "班級共評／抽籤／座位系統",
+      "en": "Classroom Peer Review, Draw & Seating System",
+      "taskTypes": ["form-data"],
+      "taskLabels": ["表單與共評紀錄"],
+      "summary": "課堂分組共評、隨機抽籤與座位編排工具，需要將設定或評分紀錄寫入雲端試算表保存。",
+      "architecture": "Google Apps Script (GAS) ＋ Google Sheets 作為輕量雲端程式與資料儲存",
+      "whyThisChoice": "教師熟悉試算表整理名單與匯出，不需自架後端資料庫；但須留意 GAS 執行配額與 Web App 存取權限設定。",
+      "workflow": [
+        { "stage": "規格與隱私設計", "detail": "定義表單欄位、權限模式（僅限校內網域或指定對象），準備虛構測試名單（Student A/B、DEMO-001）。" },
+        { "stage": "開發與虛構資料測試", "detail": "以 GAS 撰寫讀寫邏輯並於獨立測試試算表驗證邊界狀況與錯誤處理。" },
+        { "stage": "審慎試用與監控", "detail": "小規模實測併發寫入與鎖定機制（LockService），避免多人同時送出覆寫資料。" }
+      ],
+      "humanCheckpoints": [
+        "切勿在開發與展示階段使用真實學生姓名與成績表。",
+        "檢查 GAS 部署身分權限，確認不會讓未授權外部人員直接讀取整份名單。"
+      ],
+      "safetyNotes": "明確區分測試版與校內實務版；若未來演進為高併發多人即時同步，需改評估 Firebase 等架構。本範例僅示意以虛構資料測試之流程，不宣稱已正式部署。",
+      "statusNote": "工作流程示意（以虛構資料測試為前提，不宣稱已正式部署）。"
+    },
+    {
+      "id": "case-c",
+      "code": "案例 C",
+      "title": "影像拍攝技巧教材網站",
+      "en": "Filming Techniques Instructional Media",
+      "taskTypes": ["media-creation", "frontend-interactive"],
+      "taskLabels": ["影音與圖像教材", "純前端互動教材"],
+      "summary": "結合 AI 生成運鏡示範短片、分類整理拍攝手法（如特寫、推軌、構圖），發布為可在手機隨時翻閱的視覺教材。",
+      "architecture": "影音生成工具產製示範片段 → 人工篩選分類與壓縮 → 靜態網頁或入口頁發布",
+      "whyThisChoice": "部分拍攝運鏡在課堂難以即時實景示範，先以 AI 影片工具產出概念片段，再依教學單元分類編排。",
+      "workflow": [
+        { "stage": "腳本與生成", "detail": "為每種運鏡撰寫清楚提示詞，區分保留原始專案檔與壓縮後之網頁播放檔。" },
+        { "stage": "品質與授權檢查", "detail": "剔除物理變形或與拍攝原理不符的片段，確認方案授權允許教學公開播放並標示 AI 生成。" },
+        { "stage": "分類發布與手機實測", "detail": "建立清楚分類索引頁，實際以 360/390 px 手機瀏覽器測試影片載入、直橫向版面與文字可讀性。" }
+      ],
+      "humanCheckpoints": [
+        "確認生成畫面確實正確詮釋該拍攝技巧，避免技術誤導學生。",
+        "留意影片檔案總容量，避免超過 GitHub Pages 單站 1 GB 上限或造成手機流量負擔。"
+      ],
+      "safetyNotes": "明確標示示範短片為 AI 輔助生成，並檢查浮水印與方案商用/公開播放條款。",
+      "statusNote": "工作流程示意；實際媒體託管位置須依檔案大小與授權條件評估。"
+    },
+    {
+      "id": "case-d",
+      "code": "案例 D",
+      "title": "螢幕錄影轉多格式教學教材",
+      "en": "Screen Recording Repurposing Pipeline",
+      "taskTypes": ["tutorial-repurpose", "media-creation"],
+      "taskLabels": ["螢幕錄影再製", "影音與圖像教材"],
+      "summary": "將教師口述操作錄影轉化為精簡教學影片、校正字幕（SRT）與圖文步驟手冊，兼顧操作清晰度與學生隱私安全。",
+      "architecture": "虛構資料環境錄影 → 逐字稿剪輯與字幕修正 → 游標放大/標註 → 影片＋SRT＋圖文手冊",
+      "whyThisChoice": "一次錄製同時產出影片、字幕與靜態步驟文件，滿足不同學習步調與無障礙閱讀需求。",
+      "workflow": [
+        { "stage": "錄製前去識別化", "detail": "建立測試帳號並使用 Student A/B、DEMO-001/002 等虛構資料，隱藏個人書籤與通知。" },
+        { "stage": "錄影與剪輯", "detail": "依工具定位選擇（如 Screen Studio 放大呈現、Descript 逐字稿刪減停頓、Guidde 產出步驟手冊或 CapCut 通用剪輯）。" },
+        { "stage": "人工隱私與字幕查核", "detail": "人工校對繁體中文專有名詞字幕，逐幀確認畫面、音訊、縮圖與匯出檔均無個資外洩。" }
+      ],
+      "humanCheckpoints": [
+        "不臆測既有研習場次所用的實際工具，依自身作業系統（如 Screen Studio 僅限 macOS）選擇合適方案。",
+        "了解「代碼化不必然匿名」，虛構資料須涵蓋分數與備註欄位。"
+      ],
+      "safetyNotes": "嚴禁將含真實學生個資之原始錄影直接上傳雲端 AI 剪輯工具。",
+      "statusNote": "工作流程示意；研習實際採用之第三方工具未知，不作猜測。"
+    },
+    {
+      "id": "case-e",
+      "code": "案例 E",
+      "title": "本網站建置與持續更新工作流",
+      "en": "AI User Framework Site Lifecycle",
+      "taskTypes": ["site-workflow", "frontend-interactive"],
+      "taskLabels": ["網站策劃與維護", "純前端互動教材"],
+      "summary": "展示「策略規劃 → 代理開發與實測 → 審核發布 → 長期研究提案」的跨工具協作與治理模式。",
+      "architecture": "ChatGPT 策劃規格 → Antigravity 查證開發與本機驗收 → GitHub Pages 獨立發布 → Mobi 定期研究提案",
+      "whyThisChoice": "將內容（JSON）、規格（Markdown/Schema）與網站介面（HTML/CSS/JS）完全解耦，無須後端或付費 API 即可長期維護。",
+      "workflow": [
+        { "stage": "策劃與規格封裝", "detail": "於 ChatGPT 釐清八大主題、視覺規範、互動規格、驗收清單與 JSON Schema。" },
+        { "stage": "代理查證與開發", "detail": "於獨立資料夾授權 Antigravity 查證官方文件、建立 site/ 網站並完成多尺寸與互動實測。" },
+        { "stage": "人工驗收與獨立發布", "detail": "使用者檢視測試報告與畫面後，才授權建立獨立 GitHub repo（如 ai-user-framework）發布 Pages，絕不覆寫既有網站。" },
+        { "stage": "持續更新治理", "detail": "由 Mobi 定期追蹤官方異動並輸出符合 08_UPDATE_SCHEMA.json 的更新提案，經人工審核後交 Antigravity 驗證合併。" }
+      ],
+      "humanCheckpoints": [
+        "本機驗收未通過前不得公開部署。",
+        "Mobi 更新提案一律先進待審區（staging/），不得直接覆寫正式資料檔。"
+      ],
+      "safetyNotes": "規格與私密草稿不混入公開發布分支；每次發布保留版本標籤與回復紀錄。",
+      "statusNote": "工作流程示意；本機開發與驗收為第一階段，GitHub Pages 公開部署須待使用者確認後執行。"
+    }
+  ]
+}

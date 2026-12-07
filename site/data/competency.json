@@ -1,0 +1,95 @@
+{
+  "notice": "本能力地圖為自訂學習導航工具，並非正式能力認證；可依實際教學或工作需求跨級發展，絕不以使用過的工具數量作為評分標準。所有勾選紀錄僅保存在您的瀏覽器本機（localStorage），不收集或傳送任何個人資料。",
+  "levels": [
+    {
+      "id": "L1",
+      "code": "L1",
+      "title": "基礎使用",
+      "en": "Foundational Use",
+      "summary": "能清楚提問、善用搜尋探索並養成基本來源查證與隱私警覺。",
+      "recommendedPage": "tools",
+      "recommendedPageLabel": "前往 01 AI 工具地圖",
+      "behaviors": [
+        { "id": "l1-1", "text": "能清楚描述任務背景、對象與期望格式，而非只下單句模糊指令。" },
+        { "id": "l1-2", "text": "對 AI 生成的事實、數據或法規說法，會回頭核對至少一個原始官方來源。" },
+        { "id": "l1-3", "text": "知道不在一般公開對話視窗貼入真實學生姓名、學號、成績或帳號密碼。" },
+        { "id": "l1-4", "text": "能分辨通用對話工具與指定來源工具（如 Gemini Notebook）的適用時機。" }
+      ]
+    },
+    {
+      "id": "L2",
+      "code": "L2",
+      "title": "內容創作",
+      "en": "Content Creation",
+      "summary": "能運用文字、圖像、聲音、簡報或影音工具完成教材草稿，並做品質與著作權把關。",
+      "recommendedPage": "creation",
+      "recommendedPageLabel": "前往 02 內容生成",
+      "behaviors": [
+        { "id": "l2-1", "text": "遵循「需求→素材→提示→生成→檢查→修訂→匯出」流程，而非一次生成即直接使用。" },
+        { "id": "l2-2", "text": "會區分並妥善保存「可編輯原始檔」與「發布成品」，以便後續修訂。" },
+        { "id": "l2-3", "text": "發布教材前會檢查事實正確性、視覺一致性、字體可讀性與著作權授權範圍。" },
+        { "id": "l2-4", "text": "能將螢幕錄影透過逐字稿與字幕校正再製為清楚的教學影片或圖文手冊。" }
+      ]
+    },
+    {
+      "id": "L3",
+      "code": "L3",
+      "title": "資源整合",
+      "en": "Resource Integration",
+      "summary": "能跨工具串接研究、素材與知識庫，並清楚處理跨帳號權限與人工驗收點。",
+      "recommendedPage": "workflow",
+      "recommendedPageLabel": "前往 03 跨工具協作",
+      "behaviors": [
+        { "id": "l3-1", "text": "能規劃 3 個以上工具的分工，明確標出每一步的輸入格式與輸出成品。" },
+        { "id": "l3-2", "text": "不會假設本機、Google Drive、GitHub 與不同 AI 帳號間權限會自動互通。" },
+        { "id": "l3-3", "text": "會在關鍵交接處設置「人工驗收點」，確認品質無誤才進入下一步驟。" },
+        { "id": "l3-4", "text": "能為教材與資料建立結構化命名與版本資料夾，方便團隊或未來的自己接手。" }
+      ]
+    },
+    {
+      "id": "L4",
+      "code": "L4",
+      "title": "應用開發與發布",
+      "en": "App Development & Publishing",
+      "summary": "理解前端與雲端託管基礎差異，能將互動原型轉化為可分享、可測試的線上成品。",
+      "recommendedPage": "deployment",
+      "recommendedPageLabel": "前往 04 部署與發布",
+      "behaviors": [
+        { "id": "l4-1", "text": "能清楚區分「生成 ≠ 儲存 ≠ 部署 ≠ 發布」，並理解 HTML/CSS/JS 與後端/資料庫分工。" },
+        { "id": "l4-2", "text": "能依據是否需要資料持久化、登入、多人同步與維護成本，選擇合適平台（如 Pages / GAS / Firebase）。" },
+        { "id": "l4-3", "text": "正式公開前會於本機伺服器實測桌面、手機與 Chromebook 尺寸及鍵盤操作。" },
+        { "id": "l4-4", "text": "確保公開靜態檔案中絕不含 API Key、私密憑證或真實個人資料。" }
+      ]
+    },
+    {
+      "id": "L5",
+      "code": "L5",
+      "title": "Agent 委派與驗收",
+      "en": "Agent Delegation & Acceptance",
+      "summary": "能撰寫完整任務規格委派給程式或工作代理，並建立授權紅線與實測驗收習慣。",
+      "recommendedPage": "agent",
+      "recommendedPageLabel": "前往 05 AI Agent",
+      "behaviors": [
+        { "id": "l5-1", "text": "能區分對話式 AI、自主 Agent（如 Antigravity / Codex / Claude Code）與流程自動化工具（如 n8n / Make）。" },
+        { "id": "l5-2", "text": "委派任務時會寫明「目標、輸入、限制、交付物、測試方式、停止條件」六要素。" },
+        { "id": "l5-3", "text": "要求代理對外部發布、登入、付費、覆寫或刪除等不可逆操作必須停下請示。" },
+        { "id": "l5-4", "text": "僅依據實際執行紀錄、測試報告與截圖驗收結果，不接受未經實測的口頭宣稱。" }
+      ]
+    },
+    {
+      "id": "L6",
+      "code": "L6",
+      "title": "工作流程設計",
+      "en": "Workflow Architecture & Maintenance",
+      "summary": "能設計可持續演進的知識與應用維護制度，兼顧安全治理、更新驗證與版本回復。",
+      "recommendedPage": "safety",
+      "recommendedPageLabel": "前往 07 AI 安全素養",
+      "behaviors": [
+        { "id": "l6-1", "text": "能將內容資料（JSON）與介面（UI）分離，降低長期更新維護的風險與成本。" },
+        { "id": "l6-2", "text": "建立「提案待審區 → Schema 格式驗證 → 人工確認來源 → 測試發布」的更新治理流程。" },
+        { "id": "l6-3", "text": "具備版本標籤（Tag）、變更紀錄與回復機制，遇到異常發布時能快速回退。" },
+        { "id": "l6-4", "text": "能針對不同教學情境（純互動、共評紀錄、影音教材）規劃兼顧隱私與永續的端到端架構。" }
+      ]
+    }
+  ]
+}

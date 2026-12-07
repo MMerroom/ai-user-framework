@@ -1,0 +1,160 @@
+{
+  "stepTypes": [
+    { "id": "research", "label": "研究", "desc": "盤點官方文件、來源查證與需求探索" },
+    { "id": "plan", "label": "策劃", "desc": "界定目標、架構、限制與驗收標準" },
+    { "id": "generate", "label": "生成", "desc": "產出文字、圖像、影音、素材或程式初稿" },
+    { "id": "develop", "label": "開發", "desc": "整合前端/資料檔/互動邏輯與樣式" },
+    { "id": "test", "label": "測試", "desc": "本機預覽、跨尺寸、鍵盤與邊界測試" },
+    { "id": "publish", "label": "發布", "desc": "經授權後部署至目標平台並驗收正式網址" },
+    { "id": "maintain", "label": "維護", "desc": "定期追蹤更新提案、驗證 Schema 與版本紀錄" }
+  ],
+  "suggestedTools": [
+    "ChatGPT",
+    "Gemini",
+    "Claude",
+    "Gemini Notebook（原 NotebookLM）",
+    "Perplexity",
+    "Google Antigravity",
+    "OpenAI Codex",
+    "Claude Code",
+    "GitHub Pages",
+    "Google Sites",
+    "GAS + Google Sheets",
+    "Firebase",
+    "Descript",
+    "Guidde",
+    "Screen Studio",
+    "CapCut",
+    "Canva / Gamma",
+    "Mobi（持續研究角色）",
+    "人工審核 / 自訂工具"
+  ],
+  "templates": [
+    {
+      "id": "this-site",
+      "title": "範例 1：本網站協作與維護流程（案例 E）",
+      "description": "從 ChatGPT 規格策劃、Antigravity 開發測試、GitHub Pages 發布到 Mobi 雙週研究更新提案。",
+      "steps": [
+        {
+          "type": "plan",
+          "tool": "ChatGPT",
+          "input": "教學痛點、八大主題範圍、視覺與驗收需求",
+          "output": "規格包（02_CONTENT.md ~ 08_UPDATE_SCHEMA.json）",
+          "checkpoint": "人工確認核心概念完整、無品牌排行偏見、隱私紅線明確"
+        },
+        {
+          "type": "research",
+          "tool": "Google Antigravity",
+          "input": "規格包內列出的工具與部署平台清單",
+          "output": "官方來源查證紀錄與待查證事項清單",
+          "checkpoint": "人工核對官方連結、查證日期，確認無捏造數據"
+        },
+        {
+          "type": "develop",
+          "tool": "Google Antigravity",
+          "input": "規格包與查證後 JSON 資料",
+          "output": "site/ 靜態網站（八頁內容＋五項互動＋隱私示範）",
+          "checkpoint": "檢視程式碼不含密鑰、真實個資或假按鈕"
+        },
+        {
+          "type": "test",
+          "tool": "Google Antigravity",
+          "input": "本機 HTTP Server 預覽站台",
+          "output": "桌面/手機/Chromebook 截圖與驗收測試報告",
+          "checkpoint": "使用者實際檢視畫面、報告與互動行為後批准發布"
+        },
+        {
+          "type": "publish",
+          "tool": "GitHub Pages",
+          "input": "已驗收之 site/ 專案與獨立 repo 授權",
+          "output": "公開靜態網站 URL 與版本標籤",
+          "checkpoint": "實測正式 URL 子路徑資源、深連結與手機操作"
+        },
+        {
+          "type": "maintain",
+          "tool": "Mobi（持續研究角色）",
+          "input": "目前基準版本與 08_UPDATE_SCHEMA.json",
+          "output": "待審區 JSON 更新提案與繁體中文摘要",
+          "checkpoint": "使用者審核差異與官方來源後，再交 Antigravity 合併測試"
+        }
+      ]
+    },
+    {
+      "id": "tutorial-video",
+      "title": "範例 2：教學螢幕錄影再製流程（案例 D）",
+      "description": "事前改用虛構資料錄製操作，經逐字稿剪輯、字幕校正與人工逐幀隱私查核後產出多格式教材。",
+      "steps": [
+        {
+          "type": "plan",
+          "tool": "人工審核 / 自訂工具",
+          "input": "教學目標與欲示範之軟體介面",
+          "output": "虛構測試帳號與虛構資料（Student A/B、DEMO-001）",
+          "checkpoint": "確認畫面、瀏覽器書籤與通知皆無真實學生個資"
+        },
+        {
+          "type": "generate",
+          "tool": "Screen Studio",
+          "input": "教學腳本與虛構資料畫面",
+          "output": "原始螢幕錄影與口述音軌",
+          "checkpoint": "檢查解析度、麥克風音量與游標清晰度"
+        },
+        {
+          "type": "develop",
+          "tool": "Descript",
+          "input": "原始錄影檔",
+          "output": "刪減停頓失誤後之影片、校正字幕 SRT 與逐字稿",
+          "checkpoint": "人工逐句校對繁體中文專有名詞字幕"
+        },
+        {
+          "type": "test",
+          "tool": "人工審核 / 自訂工具",
+          "input": "剪輯成品影片、SRT、縮圖與圖文手冊",
+          "output": "隱私與可讀性查核清單",
+          "checkpoint": "逐幀檢查畫面、音訊、字幕與匯出檔 metadata 皆無個資外洩"
+        },
+        {
+          "type": "publish",
+          "tool": "Google Sites",
+          "input": "核可之影片、SRT 字幕與圖文手冊",
+          "output": "課程入口頁發布教材",
+          "checkpoint": "確認觀看權限與手機字幕顯示正常"
+        }
+      ]
+    },
+    {
+      "id": "interactive-material",
+      "title": "範例 3：純前端互動教材開發（案例 A）",
+      "description": "從教學概念設計、原型測試到獨立靜態網頁部署與多裝置驗收。",
+      "steps": [
+        {
+          "type": "plan",
+          "tool": "ChatGPT",
+          "input": "色彩/像素鑲嵌單元學習目標",
+          "output": "互動規則、操作按鈕與學習單需求",
+          "checkpoint": "確認互動焦點對準教學目標，避免過度複雜"
+        },
+        {
+          "type": "generate",
+          "tool": "Claude",
+          "input": "互動規格草稿",
+          "output": "可操作之初期互動原型",
+          "checkpoint": "教師試玩檢視操作直覺度與色盲友善對比"
+        },
+        {
+          "type": "develop",
+          "tool": "Google Antigravity",
+          "input": "原型與教學修正回饋",
+          "output": "獨立 HTML/CSS/JS 靜態互動教材",
+          "checkpoint": "確認零外部登入依賴、支援觸控與 Chromebook"
+        },
+        {
+          "type": "publish",
+          "tool": "GitHub Pages",
+          "input": "驗收後靜態檔",
+          "output": "可直接於課堂分享之公開網址",
+          "checkpoint": "於教室網路與學生載具實測載入速度"
+        }
+      ]
+    }
+  ]
+}
