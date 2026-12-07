@@ -1,0 +1,24 @@
+{
+  "base_version": "1.0.0",
+  "checked_date": "2026-12-04",
+  "updates": [
+    {
+      "id": "upd-20261204-notebooklm-rename",
+      "category": "tools",
+      "action": "revise",
+      "title": "補充 NotebookLM 更名為 Gemini Notebook 之官方定位與整合說明",
+      "previous": "NotebookLM（指定來源的知識整理）",
+      "proposed": "Gemini Notebook（原 NotebookLM）：忠於指定來源的知識研究與學習工作區，支援與 Gemini 雙向同步、語音摘要、學習卡與部分 LMS LTI 整合。",
+      "reason": "Google 官方已將 NotebookLM 逐步更名為 Gemini Notebook 並擴充與 Gemini 生態的雙向引用能力。",
+      "sources": [
+        {
+          "title": "Google Support - NotebookLM / Gemini Notebook",
+          "url": "https://support.google.com/notebooklm/",
+          "published_date": null
+        }
+      ],
+      "limitations": "中文介面全面更名時程與各校 LTI 整合開通狀態仍須依個別學校 Google Workspace 管理員設定確認。",
+      "status": "verified"
+    }
+  ]
+}

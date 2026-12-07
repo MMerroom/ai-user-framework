@@ -1,0 +1,18 @@
+{
+  "base_version": "1.0.0",
+  "checked_date": "2026/12/99",
+  "updates": [
+    {
+      "id": "upd-invalid-example",
+      "category": "unknown_category",
+      "action": "delete_all",
+      "title": "不合法提案測試樣本",
+      "previous": null,
+      "proposed": "缺少有效來源且分類與動作不合法",
+      "reason": "測試驗證腳本是否能正確攔截不合規資料",
+      "sources": [],
+      "limitations": "無",
+      "status": "approved_without_review"
+    }
+  ]
+}
